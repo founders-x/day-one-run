@@ -503,6 +503,13 @@ input[type="radio"] {
     .nav-links {
         display: none;
     }
+
+    /* Absolutely positioned above the "community runs" span mid-sentence;
+       below 768px the paragraph reflows at every width and the label drifts
+       onto unrelated words instead of sitting over its anchor text. */
+    .accent-overlay {
+        display: none !important;
+    }
 }
 
 @media (min-width: 769px) {
