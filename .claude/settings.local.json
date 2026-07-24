@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p css js)",
+      "Bash(cp \"COMPLETE css/style.css\" css/style.css)",
+      "Bash(cp \"COMPLETE css/COMPLETE js/script.js\" js/script.js)",
+      "Bash(rm -rf \"COMPLETE css\")",
+      "Bash(rm -f \"run-details.html\")",
+      "Bash(mv \"UPDATED run-details.html\" \"run-details.html\")",
+      "Bash(node scripts/fix-mobile-nav.js)",
+      "Bash(node -e ' *)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(netlify --version)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}

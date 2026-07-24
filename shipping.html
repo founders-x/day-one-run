@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Information - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-6 md:px-12 max-w-4xl mx-auto">
+        <div class="mb-8">
+            <a href="shop.html" class="text-sm text-muted-gray hover:text-white transition inline-flex items-center mb-4">
+                ← Back to Shop
+            </a>
+            <h1 class="text-5xl md:text-7xl font-black mb-6">Shipping Information</h1>
+            <p class="text-xl text-gray-300">Fast, reliable delivery to keep you running</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-12 px-6 md:px-12 max-w-4xl mx-auto">
+        
+        <!-- Shipping Options -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Shipping Options</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Standard Shipping</h3>
+                            <p class="text-muted-gray mb-4">5-7 business days</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-2xl font-bold">€4.95</p>
+                            <p class="text-sm text-green-500 mt-1">FREE over €75</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Available for all EU countries
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Track your order online
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Carbon-neutral delivery
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Express Shipping</h3>
+                            <p class="text-muted-gray mb-4">2-3 business days</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-2xl font-bold">€9.95</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Priority handling
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Real-time tracking
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Signature required
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Next Day Delivery</h3>
+                            <p class="text-muted-gray mb-4">Order by 2 PM for next day</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-2xl font-bold">€14.95</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Available in Germany only
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Guaranteed delivery
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-red mr-2">✓</span>
+                            Weekend delivery available
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Processing Times -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Processing Times</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    Orders are processed Monday through Friday, excluding public holidays. Orders placed after 2 PM will be processed the next business day.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                    <div>
+                        <h4 class="font-bold mb-2">Standard Items</h4>
+                        <p class="text-sm text-muted-gray">Ships within 1-2 business days</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Pre-Order Items</h4>
+                        <p class="text-sm text-muted-gray">Ships on the specified date</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Custom Items</h4>
+                        <p class="text-sm text-muted-gray">Ships within 5-7 business days</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Sale Items</h4>
+                        <p class="text-sm text-muted-gray">May take 2-3 business days</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- International Shipping -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">International Shipping</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                    <thead>
+                        <tr class="border-b border-gray-700">
+                            <th class="text-left py-4 px-4">Region</th>
+                            <th class="text-left py-4 px-4">Delivery Time</th>
+                            <th class="text-left py-4 px-4">Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-300">
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Germany</td>
+                            <td class="py-4 px-4">2-4 business days</td>
+                            <td class="py-4 px-4">FREE over €75</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">EU Countries</td>
+                            <td class="py-4 px-4">5-7 business days</td>
+                            <td class="py-4 px-4">€9.95</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Switzerland & Norway</td>
+                            <td class="py-4 px-4">7-10 business days</td>
+                            <td class="py-4 px-4">€14.95</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">United Kingdom</td>
+                            <td class="py-4 px-4">7-10 business days</td>
+                            <td class="py-4 px-4">€14.95</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">Rest of World</td>
+                            <td class="py-4 px-4">10-15 business days</td>
+                            <td class="py-4 px-4">€24.95</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Order Tracking -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Track Your Order</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <p class="text-gray-300 mb-6">
+                    Once your order ships, you'll receive a confirmation email with a tracking number. Use it to track your package in real-time.
+                </p>
+                <div class="flex gap-4">
+                    <input type="text" placeholder="Enter tracking number" class="flex-1 bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                    <button class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition">
+                        Track
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customs & Duties -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Customs & Import Duties</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    For orders shipped outside the EU, customs fees and import duties may apply based on your country's regulations. These charges are the responsibility of the recipient and are not included in the product or shipping costs.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    We recommend checking with your local customs office for more information about potential charges before placing your order.
+                </p>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Shipping FAQs</h2>
+            <div class="space-y-4">
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I change my shipping address after placing an order?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        You can change your shipping address within 1 hour of placing your order by contacting our customer service team. After that, we cannot guarantee changes as your order may already be in processing.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do you ship to P.O. boxes?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes, we ship to P.O. boxes within Germany and select EU countries. However, express and next-day delivery options are not available for P.O. box addresses.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What if my package is lost or damaged?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        All shipments are insured. If your package is lost or arrives damaged, please contact us within 48 hours of the expected delivery date, and we'll arrange a replacement or refund.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I pick up my order instead of having it shipped?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We don't currently offer in-store pickup. All orders are shipped directly from our warehouse to ensure the fastest delivery time.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="bg-card-dark p-8 border border-gray-800 text-center">
+            <h3 class="text-2xl font-bold mb-4">Still Have Questions?</h3>
+            <p class="text-gray-300 mb-6">Our customer service team is here to help</p>
+            <a href="contact.html" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition inline-block">
+                Contact Us
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

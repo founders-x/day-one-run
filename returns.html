@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Returns & Exchanges - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-6 md:px-12 max-w-4xl mx-auto">
+        <div class="mb-8">
+            <a href="shop.html" class="text-sm text-muted-gray hover:text-white transition inline-flex items-center mb-4">
+                ← Back to Shop
+            </a>
+            <h1 class="text-5xl md:text-7xl font-black mb-6">Returns & Exchanges</h1>
+            <p class="text-xl text-gray-300">We want you to love your gear. If not, we've got you covered.</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-12 px-6 md:px-12 max-w-4xl mx-auto">
+        
+        <!-- 30-Day Policy -->
+        <div class="mb-16">
+            <div class="bg-card-dark p-8 border border-green-600">
+                <div class="flex items-start gap-4">
+                    <div class="text-4xl">✓</div>
+                    <div>
+                        <h2 class="text-2xl font-bold mb-4">30-Day Return Policy</h2>
+                        <p class="text-gray-300 leading-relaxed">
+                            Not completely satisfied? Return your unworn, unwashed items within 30 days of delivery for a full refund or exchange. No questions asked.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Return -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">How to Return or Exchange</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start gap-6">
+                        <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            1
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-3">Start Your Return</h3>
+                            <p class="text-gray-300 mb-4">
+                                Log in to your account and go to "My Orders". Select the item you want to return and choose "Return Item".
+                            </p>
+                            <button class="bg-white text-black px-6 py-2 font-bold text-sm hover:bg-gray-200 transition">
+                                Start Return
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start gap-6">
+                        <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            2
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-3">Print Your Label</h3>
+                            <p class="text-gray-300">
+                                You'll receive a prepaid return label via email. Print it and attach it to your package. Returns within the EU are free.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start gap-6">
+                        <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            3
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-3">Ship It Back</h3>
+                            <p class="text-gray-300">
+                                Drop off your package at any post office or courier location. You'll receive a tracking number to monitor your return.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-card-dark p-8 border border-gray-800">
+                    <div class="flex items-start gap-6">
+                        <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            4
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-3">Get Your Refund</h3>
+                            <p class="text-gray-300">
+                                Once we receive and inspect your return (usually 3-5 business days), we'll process your refund to the original payment method within 5-7 business days.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exchanges -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Exchanges</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Need a different size or color? We make exchanges easy:
+                </p>
+                <ul class="space-y-3 text-gray-300">
+                    <li class="flex items-start">
+                        <span class="text-accent-red mr-3">✓</span>
+                        <span>Free exchanges within the EU</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-accent-red mr-3">✓</span>
+                        <span>We'll ship your new item as soon as we receive your return</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-accent-red mr-3">✓</span>
+                        <span>If the new item is more expensive, just pay the difference</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-accent-red mr-3">✓</span>
+                        <span>If it's less expensive, we'll refund the difference</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Return Conditions -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Return Conditions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-card-dark p-6 border border-green-600">
+                    <h3 class="font-bold text-lg mb-4 flex items-center">
+                        <span class="text-green-500 mr-2">✓</span> Returnable Items
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li>• Unworn, unwashed items</li>
+                        <li>• Original tags attached</li>
+                        <li>• In original packaging</li>
+                        <li>• Within 30 days of delivery</li>
+                        <li>• With proof of purchase</li>
+                    </ul>
+                </div>
+                <div class="bg-card-dark p-6 border border-red-600">
+                    <h3 class="font-bold text-lg mb-4 flex items-center">
+                        <span class="text-red-500 mr-2">✗</span> Non-Returnable Items
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li>• Worn or washed items</li>
+                        <li>• Items without tags</li>
+                        <li>• Personalized/custom items</li>
+                        <li>• Sale items marked "final sale"</li>
+                        <li>• Gift cards</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Refund Timeline -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Refund Timeline</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-20 flex-shrink-0 text-right">
+                            <span class="text-2xl font-bold">3-5</span>
+                            <p class="text-xs text-muted-gray">days</p>
+                        </div>
+                        <div class="flex-1 border-l-2 border-gray-700 pl-6">
+                            <p class="font-semibold">Return Processing</p>
+                            <p class="text-sm text-gray-400">We inspect your return</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-20 flex-shrink-0 text-right">
+                            <span class="text-2xl font-bold">5-7</span>
+                            <p class="text-xs text-muted-gray">days</p>
+                        </div>
+                        <div class="flex-1 border-l-2 border-gray-700 pl-6">
+                            <p class="font-semibold">Refund Processing</p>
+                            <p class="text-sm text-gray-400">Money returned to original payment method</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-20 flex-shrink-0 text-right">
+                            <span class="text-2xl font-bold">2-10</span>
+                            <p class="text-xs text-muted-gray">days</p>
+                        </div>
+                        <div class="flex-1 border-l-2 border-gray-700 pl-6">
+                            <p class="font-semibold">Bank Processing</p>
+                            <p class="text-sm text-gray-400">Depends on your bank/card provider</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Damaged or Defective -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Damaged or Defective Items</h2>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    We inspect all items before shipping, but if you receive a damaged or defective product:
+                </p>
+                <ol class="space-y-3 text-gray-300 list-decimal list-inside">
+                    <li>Contact us within 48 hours of delivery</li>
+                    <li>Provide photos of the damage/defect</li>
+                    <li>We'll arrange a free replacement or full refund</li>
+                    <li>No need to return the damaged item (we may request photos)</li>
+                </ol>
+                <div class="mt-6 pt-6 border-t border-gray-700">
+                    <a href="contact.html" class="text-white font-semibold hover:text-gray-300 transition inline-flex items-center">
+                        Report a Problem <span class="ml-2">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Return FAQs</h2>
+            <div class="space-y-4">
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I return sale items?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Most sale items can be returned within 30 days unless marked as "final sale". Check the product page for specific return eligibility.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What if I lost my receipt?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        No problem! If you ordered online, we have your order history. If you purchased in person, we can look up your transaction with the card you used.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I return items purchased during a community run event?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! Items purchased at our run events can be returned within 30 days. Just start a return online and we'll email you a prepaid label.
+                    </p>
+                </details>
+                <details class="bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do you offer exchanges for international orders?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes, but international return shipping costs are the customer's responsibility. We recommend requesting a refund and placing a new order for faster processing.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="bg-card-dark p-8 border border-gray-800 text-center">
+            <h3 class="text-2xl font-bold mb-4">Need Help With Your Return?</h3>
+            <p class="text-gray-300 mb-6">Our team is here to make it easy</p>
+            <a href="contact.html" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition inline-block">
+                Contact Support
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

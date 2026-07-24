@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-6 md:px-12 max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-black mb-6">Terms of Service</h1>
+        <p class="text-xl text-gray-300 mb-4">Last updated: January 1, 2026</p>
+        <p class="text-gray-400">
+            Please read these terms carefully before using our services. By accessing or using day one Run, you agree to be bound by these terms.
+        </p>
+    </section>
+
+    <!-- Content -->
+    <section class="py-12 px-6 md:px-12 max-w-4xl mx-auto">
+        
+        <!-- Quick Links -->
+        <div class="bg-card-dark p-6 border border-gray-800 mb-12">
+            <h3 class="font-bold mb-4">Quick Navigation</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+                <a href="#acceptance" class="text-gray-400 hover:text-white transition">Acceptance</a>
+                <a href="#services" class="text-gray-400 hover:text-white transition">Our Services</a>
+                <a href="#account" class="text-gray-400 hover:text-white transition">User Accounts</a>
+                <a href="#purchases" class="text-gray-400 hover:text-white transition">Purchases</a>
+                <a href="#runs" class="text-gray-400 hover:text-white transition">Community Runs</a>
+                <a href="#liability" class="text-gray-400 hover:text-white transition">Liability</a>
+            </div>
+        </div>
+
+        <!-- Acceptance -->
+        <div id="acceptance" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">1. Acceptance of Terms</h2>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                By accessing or using the day one Run website, mobile application, or participating in our community runs, you agree to comply with and be bound by these Terms of Service and all applicable laws and regulations.
+            </p>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                If you do not agree with any part of these terms, you may not use our services.
+            </p>
+            <div class="bg-card-dark p-6 border border-gray-800">
+                <p class="text-sm text-gray-300">
+                    <strong>Legal Entity:</strong> These terms constitute a legally binding agreement between you and day one Run GmbH, a company registered in Germany (Registration Number: HRB 123456).
+                </p>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <div id="services" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">2. Our Services</h2>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                day one Run provides:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>An e-commerce platform for purchasing running apparel and accessories</li>
+                <li>Free community running events in various cities</li>
+                <li>Online community features and content</li>
+                <li>Newsletter and marketing communications (with consent)</li>
+            </ul>
+            <p class="text-gray-300 leading-relaxed">
+                We reserve the right to modify, suspend, or discontinue any aspect of our services at any time without prior notice.
+            </p>
+        </div>
+
+        <!-- User Accounts -->
+        <div id="account" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">3. User Accounts</h2>
+            
+            <h3 class="text-xl font-bold mb-4">3.1 Account Creation</h3>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                To access certain features, you must create an account. You agree to:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Provide accurate, current, and complete information</li>
+                <li>Maintain and update your information</li>
+                <li>Keep your password secure and confidential</li>
+                <li>Be at least 16 years old</li>
+                <li>Notify us immediately of any unauthorized access</li>
+            </ul>
+
+            <h3 class="text-xl font-bold mb-4">3.2 Account Responsibilities</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                You are responsible for all activities that occur under your account. We are not liable for any loss or damage arising from your failure to maintain account security.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">3.3 Account Termination</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                We reserve the right to suspend or terminate accounts that violate these terms, engage in fraudulent activity, or for any other reason at our sole discretion.
+            </p>
+        </div>
+
+        <!-- Purchases -->
+        <div id="purchases" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">4. Purchases and Payments</h2>
+            
+            <h3 class="text-xl font-bold mb-4">4.1 Product Information</h3>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                We strive to display product colors, descriptions, and pricing as accurately as possible. However:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Colors may vary due to screen settings</li>
+                <li>Specifications may change without notice</li>
+                <li>We do not guarantee availability of any product</li>
+                <li>Prices are subject to change</li>
+            </ul>
+
+            <h3 class="text-xl font-bold mb-4">4.2 Order Acceptance</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                All orders are subject to acceptance. We reserve the right to refuse or cancel any order for any reason, including product availability, errors in pricing, or suspected fraudulent activity. If we cancel your order after payment, we will issue a full refund.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">4.3 Pricing</h3>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                All prices are listed in Euros (€) and include VAT unless otherwise stated. Additional charges may apply for:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Shipping (see our <a href="shipping.html" class="text-white underline">Shipping Policy</a>)</li>
+                <li>International customs and import duties</li>
+                <li>Express delivery options</li>
+            </ul>
+
+            <h3 class="text-xl font-bold mb-4">4.4 Payment Methods</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                We accept major credit cards, PayPal, and other payment methods as displayed at checkout. Payment information is processed securely through third-party payment processors. We do not store complete payment card details on our servers.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">4.5 Returns and Refunds</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                Our return and refund policy is detailed on our <a href="returns.html" class="text-white underline">Returns & Exchanges page</a>. By making a purchase, you agree to our return policy.
+            </p>
+        </div>
+
+        <!-- Community Runs -->
+        <div id="runs" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">5. Community Runs and Events</h2>
+            
+            <h3 class="text-xl font-bold mb-4">5.1 Participation</h3>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                By registering for a community run, you:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Confirm you are physically fit to participate</li>
+                <li>Acknowledge the inherent risks of running activities</li>
+                <li>Agree to follow all instructions from run leaders</li>
+                <li>Accept responsibility for your personal safety</li>
+                <li>Agree to respect other participants and the community</li>
+            </ul>
+
+            <h3 class="text-xl font-bold mb-4">5.2 Assumption of Risk</h3>
+            <div class="bg-card-dark p-6 border border-accent-red mb-6">
+                <p class="text-gray-300 leading-relaxed">
+                    <strong>IMPORTANT:</strong> Running involves physical exertion and inherent risks including, but not limited to, injury, illness, or in extreme cases, death. By participating, you voluntarily assume all such risks and agree that day one Run, its employees, and volunteers are not liable for any injuries or damages sustained during events.
+                </p>
+            </div>
+
+            <h3 class="text-xl font-bold mb-4">5.3 Medical Clearance</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                We strongly recommend consulting with a physician before participating, especially if you have any pre-existing health conditions. You are responsible for disclosing any medical conditions that may affect your ability to safely participate.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">5.4 Cancellations</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                We reserve the right to cancel or reschedule runs due to weather, safety concerns, or other unforeseen circumstances. We will notify registered participants via email as soon as possible.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">5.5 Code of Conduct</h3>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                Participants must:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Treat all participants with respect and courtesy</li>
+                <li>Follow traffic laws and safety guidelines</li>
+                <li>Not engage in discriminatory, harassing, or abusive behavior</li>
+                <li>Respect private property and public spaces</li>
+            </ul>
+            <p class="text-gray-300 leading-relaxed">
+                Violation of the code of conduct may result in removal from events and ban from future runs.
+            </p>
+        </div>
+
+        <!-- Intellectual Property -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">6. Intellectual Property</h2>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                All content on our website and app, including text, graphics, logos, images, and software, is the property of day one Run or its licensors and is protected by copyright, trademark, and other intellectual property laws.
+            </p>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                You may not:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>Copy, reproduce, or distribute our content without permission</li>
+                <li>Use our trademarks or branding without authorization</li>
+                <li>Modify or create derivative works</li>
+                <li>Scrape or data mine our website</li>
+            </ul>
+        </div>
+
+        <!-- User Content -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">7. User-Generated Content</h2>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                By submitting content (reviews, photos, comments, etc.) to our platform, you grant day one Run a worldwide, non-exclusive, royalty-free license to use, reproduce, modify, and display such content for marketing and promotional purposes.
+            </p>
+            <p class="text-gray-300 mb-4 leading-relaxed">
+                You represent that:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 mb-6">
+                <li>You own or have rights to the content you submit</li>
+                <li>Your content does not violate any third-party rights</li>
+                <li>Your content does not contain defamatory, offensive, or illegal material</li>
+            </ul>
+        </div>
+
+        <!-- Liability -->
+        <div id="liability" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">8. Limitation of Liability</h2>
+            <div class="bg-card-dark p-6 border border-gray-800 mb-6">
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    TO THE MAXIMUM EXTENT PERMITTED BY LAW, DAY ONE RUN SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    Our total liability for any claims arising from these terms or our services shall not exceed the amount you paid to us in the 12 months prior to the claim, or €100, whichever is greater.
+                </p>
+            </div>
+        </div>
+
+        <!-- Indemnification -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">9. Indemnification</h2>
+            <p class="text-gray-300 leading-relaxed">
+                You agree to indemnify and hold harmless day one Run, its officers, directors, employees, and agents from any claims, damages, losses, liabilities, and expenses (including legal fees) arising from your use of our services, violation of these terms, or violation of any rights of another.
+            </p>
+        </div>
+
+        <!-- Dispute Resolution -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">10. Dispute Resolution</h2>
+            
+            <h3 class="text-xl font-bold mb-4">10.1 Governing Law</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                These terms are governed by the laws of Germany. Any disputes shall be subject to the exclusive jurisdiction of the courts in Berlin, Germany.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">10.2 Informal Resolution</h3>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                Before filing a claim, please contact us at <a href="mailto:legal@dayonerun.com" class="text-white underline">legal@dayonerun.com</a> to attempt to resolve the dispute informally.
+            </p>
+
+            <h3 class="text-xl font-bold mb-4">10.3 EU Online Dispute Resolution</h3>
+            <p class="text-gray-300 leading-relaxed">
+                EU consumers may use the European Commission's Online Dispute Resolution platform: <a href="https://ec.europa.eu/consumers/odr" class="text-white underline" target="_blank">https://ec.europa.eu/consumers/odr</a>
+            </p>
+        </div>
+
+        <!-- Changes to Terms -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">11. Changes to Terms</h2>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                We reserve the right to modify these terms at any time. Changes will be posted on this page with an updated "Last updated" date. Continued use of our services after changes constitutes acceptance of the modified terms.
+            </p>
+            <p class="text-gray-300 leading-relaxed">
+                For significant changes, we will provide prominent notice or email notification at least 30 days before the changes take effect.
+            </p>
+        </div>
+
+        <!-- Severability -->
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">12. Severability</h2>
+            <p class="text-gray-300 leading-relaxed">
+                If any provision of these terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force and effect.
+            </p>
+        </div>
+
+        <!-- Contact -->
+        <div class="bg-card-dark p-8 border border-gray-800">
+            <h2 class="text-2xl font-bold mb-4">Questions About These Terms?</h2>
+            <p class="text-gray-300 mb-6">
+                If you have any questions or concerns about these Terms of Service, please contact us:
+            </p>
+            <div class="space-y-2 text-sm">
+                <p><strong>Email:</strong> <a href="mailto:legal@dayonerun.com" class="text-white underline">legal@dayonerun.com</a></p>
+                <p><strong>Mail:</strong> Legal Department, day one Run GmbH, Friedrichstraße 123, 10117 Berlin, Germany</p>
+                <p><strong>Phone:</strong> <a href="tel:+4930123456789" class="text-white underline">+49 30 123 456 789</a></p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

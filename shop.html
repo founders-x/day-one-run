@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1556906781-9cba4a0e3eb0?w=1920&h=1080&fit=crop" 
+             alt="Shop" 
+             class="w-full h-full object-cover opacity-50">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-transparent to-black"></div>
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-6">
+            <h1 class="text-7xl md:text-9xl font-black mb-6">Shop</h1>
+            <p class="script-font text-accent-red text-4xl md:text-5xl mb-8">Performance Meets Style</p>
+            <p class="text-gray-300 text-lg max-w-2xl text-center">
+                Premium running apparel designed for the community. Every piece tested on the streets, perfected for performance.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="py-8 px-6 md:px-12 max-w-7xl mx-auto border-b border-gray-800 sticky top-[73px] bg-black z-40">
+        <div class="flex flex-wrap gap-4 items-center justify-between">
+            <div class="flex gap-3 flex-wrap">
+                <button class="filter-btn active px-6 py-2 border border-white text-sm font-semibold hover:bg-white hover:text-black transition" data-category="all">
+                    All Products
+                </button>
+                <button class="filter-btn px-6 py-2 border border-gray-700 text-sm font-semibold hover:bg-white hover:text-black transition" data-category="jackets">
+                    Jackets
+                </button>
+                <button class="filter-btn px-6 py-2 border border-gray-700 text-sm font-semibold hover:bg-white hover:text-black transition" data-category="tops">
+                    Tops
+                </button>
+                <button class="filter-btn px-6 py-2 border border-gray-700 text-sm font-semibold hover:bg-white hover:text-black transition" data-category="pants">
+                    Pants
+                </button>
+                <button class="filter-btn px-6 py-2 border border-gray-700 text-sm font-semibold hover:bg-white hover:text-black transition" data-category="accessories">
+                    Accessories
+                </button>
+            </div>
+            <select id="sort-select" class="bg-transparent border border-gray-700 px-4 py-2 text-sm focus:outline-none focus:border-white">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest First</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div id="products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8">
+            <!-- Product 1 -->
+            <div class="product-card hover-scale" data-category="jackets" data-price="129" data-date="2026-01-15">
+                <a href="product-details.html?id=1">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop" 
+                             alt="Performance Jacket" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <div class="absolute top-4 right-4 bg-accent-red text-white px-3 py-1 text-xs font-bold">
+                            NEW
+                        </div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Performance Jacket</h3>
+                    <p class="text-muted-gray text-xs mb-2">Windproof & Breathable</p>
+                    <p class="font-bold">€129.00</p>
+                </a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card hover-scale" data-category="tops" data-price="45" data-date="2026-02-01">
+                <a href="product-details.html?id=2">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1623874514711-0f321325f318?w=400&h=500&fit=crop" 
+                             alt="Training Tank" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Training Tank</h3>
+                    <p class="text-muted-gray text-xs mb-2">Moisture-Wicking</p>
+                    <p class="font-bold">€45.00</p>
+                </a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card hover-scale" data-category="tops" data-price="65" data-date="2025-12-10">
+                <a href="product-details.html?id=3">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=400&h=500&fit=crop" 
+                             alt="Long Sleeve Tee" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Long Sleeve Tee</h3>
+                    <p class="text-muted-gray text-xs mb-2">Thermal Protection</p>
+                    <p class="font-bold">€65.00</p>
+                </a>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card hover-scale" data-category="tops" data-price="39" data-date="2025-11-20">
+                <a href="product-details.html?id=4">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop" 
+                             alt="Essential Tee" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <div class="absolute top-4 right-4 bg-white text-black px-3 py-1 text-xs font-bold">
+                            BESTSELLER
+                        </div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Essential Tee</h3>
+                    <p class="text-muted-gray text-xs mb-2">Everyday Comfort</p>
+                    <p class="font-bold">€39.00</p>
+                </a>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card hover-scale" data-category="pants" data-price="89" data-date="2025-12-01">
+                <a href="product-details.html?id=5">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=400&h=500&fit=crop" 
+                             alt="Running Pants" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Running Pants</h3>
+                    <p class="text-muted-gray text-xs mb-2">Lightweight & Flexible</p>
+                    <p class="font-bold">€89.00</p>
+                </a>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card hover-scale" data-category="pants" data-price="55" data-date="2025-10-15">
+                <a href="product-details.html?id=6">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=500&fit=crop" 
+                             alt="Training Shorts" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Training Shorts</h3>
+                    <p class="text-muted-gray text-xs mb-2">Maximum Mobility</p>
+                    <p class="font-bold">€55.00</p>
+                </a>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card hover-scale" data-category="accessories" data-price="29" data-date="2026-01-05">
+                <a href="product-details.html?id=7">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=400&h=500&fit=crop" 
+                             alt="Running Cap" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Running Cap</h3>
+                    <p class="text-muted-gray text-xs mb-2">UV Protection</p>
+                    <p class="font-bold">€29.00</p>
+                </a>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card hover-scale" data-category="accessories" data-price="19" data-date="2026-01-20">
+                <a href="product-details.html?id=8">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop" 
+                             alt="Performance Socks" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <div class="absolute top-4 right-4 bg-accent-red text-white px-3 py-1 text-xs font-bold">
+                            NEW
+                        </div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Performance Socks</h3>
+                    <p class="text-muted-gray text-xs mb-2">Anti-Blister Technology</p>
+                    <p class="font-bold">€19.00</p>
+                </a>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card hover-scale" data-category="jackets" data-price="149" data-date="2025-11-01">
+                <a href="product-details.html?id=9">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop" 
+                             alt="Windbreaker" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Windbreaker</h3>
+                    <p class="text-muted-gray text-xs mb-2">All-Weather Protection</p>
+                    <p class="font-bold">€149.00</p>
+                </a>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="product-card hover-scale" data-category="tops" data-price="95" data-date="2025-12-20">
+                <a href="product-details.html?id=10">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=500&fit=crop" 
+                             alt="Tech Hoodie" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Tech Hoodie</h3>
+                    <p class="text-muted-gray text-xs mb-2">Pre/Post Run Essential</p>
+                    <p class="font-bold">€95.00</p>
+                </a>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="product-card hover-scale" data-category="accessories" data-price="35" data-date="2025-09-15">
+                <a href="product-details.html?id=11">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop" 
+                             alt="Water Bottle" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Insulated Bottle</h3>
+                    <p class="text-muted-gray text-xs mb-2">500ml Capacity</p>
+                    <p class="font-bold">€35.00</p>
+                </a>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="product-card hover-scale" data-category="accessories" data-price="25" data-date="2025-10-01">
+                <a href="product-details.html?id=12">
+                    <div class="relative overflow-hidden mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?w=400&h=500&fit=crop" 
+                             alt="Running Belt" 
+                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <button class="quick-add-btn absolute bottom-4 left-4 right-4 bg-white text-black px-6 py-3 font-bold text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            Quick Add
+                        </button>
+                    </div>
+                    <h3 class="text-sm font-semibold mb-1">Running Belt</h3>
+                    <p class="text-muted-gray text-xs mb-2">Phone & Key Storage</p>
+                    <p class="font-bold">€25.00</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="text-center mt-16">
+            <button class="px-12 py-4 border border-white font-bold text-sm hover:bg-white hover:text-black transition">
+                Load More Products
+            </button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-gray-800">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="text-4xl mb-4">🚚</div>
+                <h3 class="font-bold text-lg mb-2">Free Shipping</h3>
+                <p class="text-sm text-muted-gray">On orders over €75</p>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl mb-4">↩️</div>
+                <h3 class="font-bold text-lg mb-2">Easy Returns</h3>
+                <p class="text-sm text-muted-gray">30-day return policy</p>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl mb-4">✓</div>
+                <h3 class="font-bold text-lg mb-2">Quality Guarantee</h3>
+                <p class="text-sm text-muted-gray">Tested by our community</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-gray-800">
+        <div class="text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-6">Not Sure What You Need?</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Our running experts are here to help you find the perfect gear for your journey.
+            </p>
+            <a href="community.html" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition inline-block">
+                CONTACT US
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12">
+       <!-- Footer Grid -->
+<div class="footer-grid grid grid-cols-1 md:grid-cols-4 gap-12 pt-20 border-t border-gray-800">
+    <div>
+        <p class="text-xs text-muted-gray mb-4">
+            © 2026 day one Run.<br>All rights reserved.
+        </p>
+        <div class="social-links flex gap-4 mt-6">
+            <a href="https://instagram.com/dayonerun" target="_blank" class="text-muted-gray hover:text-white transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+            </a>
+            <a href="https://twitter.com/dayonerun" target="_blank" class="text-muted-gray hover:text-white transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+            </a>
+            <a href="https://strava.com/clubs/dayonerun" target="_blank" class="text-muted-gray hover:text-white transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+    <div>
+        <h4 class="font-bold mb-4 text-sm">Company</h4>
+        <ul class="space-y-2 text-sm">
+            <li><a href="about.html" class="text-muted-gray hover:text-white transition">About Us</a></li>
+            <li><a href="careers.html" class="text-muted-gray hover:text-white transition">Careers</a></li>
+            <li><a href="press.html" class="text-muted-gray hover:text-white transition">Press</a></li>
+            <li><a href="contact.html" class="text-muted-gray hover:text-white transition">Contact</a></li>
+        </ul>
+    </div>
+    <div>
+        <h4 class="font-bold mb-4 text-sm">Support</h4>
+        <ul class="space-y-2 text-sm">
+            <li><a href="faq.html" class="text-muted-gray hover:text-white transition">FAQ</a></li>
+            <li><a href="shipping.html" class="text-muted-gray hover:text-white transition">Shipping Info</a></li>
+            <li><a href="returns.html" class="text-muted-gray hover:text-white transition">Returns & Exchanges</a></li>
+            <li><a href="size-guide.html" class="text-muted-gray hover:text-white transition">Size Guide</a></li>
+        </ul>
+    </div>
+    <div>
+        <h4 class="font-bold mb-4 text-sm">Legal</h4>
+        <ul class="space-y-2 text-sm mb-6">
+            <li><a href="privacy-policy.html" class="text-muted-gray hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html" class="text-muted-gray hover:text-white transition">Terms of Service</a></li>
+        </ul>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+        const sortSelect = document.getElementById('sort-select');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'border-white');
+                    b.classList.add('border-gray-700');
+                });
+                
+                this.classList.add('active', 'border-white');
+                this.classList.remove('border-gray-700');
+                
+                const category = this.dataset.category;
+                filterProducts(category);
+            });
+        });
+        
+        function filterProducts(category) {
+            productCards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'scale(1)';
+                    }, 10);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'scale(0.9)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+        
+        // Sort functionality
+        sortSelect.addEventListener('change', function() {
+            const sortType = this.value;
+            const productsArray = Array.from(productCards);
+            const container = document.getElementById('products-grid');
+            
+            productsArray.sort((a, b) => {
+                switch(sortType) {
+                    case 'price-low':
+                        return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+                    case 'price-high':
+                        return parseFloat(b.dataset.price) - parseFloat(a.dataset.price);
+                    case 'newest':
+                        return new Date(b.dataset.date) - new Date(a.dataset.date);
+                    default:
+                        return 0;
+                }
+            });
+            
+            productsArray.forEach(card => container.appendChild(card));
+        });
+        
+        // Quick add functionality
+        document.querySelectorAll('.quick-add-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                // Simulated quick add
+                this.textContent = '✓ Added';
+                this.classList.add('bg-green-600');
+                
+                // Update cart count
+                const cartCount = document.querySelector('.cart-count');
+                cartCount.textContent = parseInt(cartCount.textContent) + 1;
+                
+                setTimeout(() => {
+                    this.textContent = 'Quick Add';
+                    this.classList.remove('bg-green-600');
+                }, 2000);
+            });
+        });
+        
+        // Add transition styles
+        productCards.forEach(card => {
+            card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+        });
+        
+        // Initialize cart count
+        updateCartCount();
+    </script>
+</body>
+</html>

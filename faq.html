@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-6 md:px-12 max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-black mb-6">Frequently Asked Questions</h1>
+        <p class="text-xl text-gray-300">Everything you need to know about day one Run</p>
+    </section>
+
+    <!-- Search -->
+    <section class="pb-12 px-6 md:px-12 max-w-4xl mx-auto">
+        <div class="relative">
+            <input type="text" id="faq-search" placeholder="Search for answers..." class="w-full bg-card-dark border border-gray-700 px-6 py-4 pl-12 focus:outline-none focus:border-white transition">
+            <svg class="w-5 h-5 absolute left-4 top-1/2 transform -translate-y-1/2 text-muted-gray" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="py-12 px-6 md:px-12 max-w-4xl mx-auto">
+        
+        <!-- Community Runs -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">🏃</span>
+                Community Runs
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How do I join a community run?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Simply visit our <a href="index.html#run" class="text-white underline">Runs page</a>, select your city, and click "Register Now". Registration is completely free! You'll receive a confirmation email with all the details including meeting point, time, and route information.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do I need to be an experienced runner?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Absolutely not! Our runs are designed for ALL levels. We maintain a conversational pace (around 4:30-5:00 min/km) and no one gets left behind. Whether this is your first 5k or your hundredth, you're welcome here.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What should I bring to a run?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Just bring yourself, running shoes, and water! We provide hydration stations along the route. Optional: phone for photos, small valuables can be stored with our support team.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What happens if it rains?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We run rain or shine! Runs are only cancelled in extreme weather conditions (storms, dangerous heat, etc.). You'll receive an email and app notification if a run is cancelled.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I bring a friend?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! Bring as many friends as you like. Each person should register individually so we have accurate headcounts for safety and logistics.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Orders & Shipping -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">📦</span>
+                Orders & Shipping
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How long does shipping take?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Standard shipping within Germany takes 2-4 business days. EU orders arrive in 5-7 business days. Express and next-day options are available. See our <a href="shipping.html" class="text-white underline">Shipping page</a> for full details.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do you ship internationally?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! We ship to most countries worldwide. Shipping costs and delivery times vary by location. International orders may be subject to customs fees.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I track my order?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Absolutely! Once your order ships, you'll receive a tracking number via email. You can track your package in real-time through our website or the carrier's site.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What if my package is lost or damaged?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        All shipments are insured. If your package is lost or arrives damaged, contact us within 48 hours and we'll arrange a replacement or full refund immediately.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Returns & Exchanges -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">↩️</span>
+                Returns & Exchanges
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What is your return policy?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We offer a 30-day return policy on all unworn, unwashed items with tags attached. Returns within the EU are free. See our <a href="returns.html" class="text-white underline">Returns page</a> for complete details.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How do I exchange an item for a different size?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Start a return in your account, select "Exchange" and choose your new size. We'll ship the replacement as soon as we receive your return. Exchanges are free within the EU.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How long does a refund take?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Once we receive your return (3-5 days), we process refunds within 5-7 business days. The refund will appear on your original payment method. Bank processing may take an additional 2-10 days.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I return sale items?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Most sale items can be returned unless marked as "final sale" on the product page. Check individual product listings for return eligibility.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Products -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">👕</span>
+                Products & Sizing
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How do I find my size?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Check our comprehensive <a href="size-guide.html" class="text-white underline">Size Guide</a> which includes measurements for all product categories. If you're between sizes, we recommend sizing up for comfort.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Where are your products made?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Our products are designed in Berlin and manufactured in Portugal using sustainable practices and fair labor standards. We prioritize quality and ethical production.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Are your materials sustainable?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! We use recycled polyester, organic cotton, and other sustainable materials wherever possible. All packaging is recyclable or compostable.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How should I care for my gear?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Machine wash cold with like colors, tumble dry low. Avoid fabric softeners as they can affect moisture-wicking properties. Check individual product tags for specific care instructions.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">When will sold-out items be restocked?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Popular items are restocked regularly. Sign up for restock notifications on product pages to get an email when your size becomes available.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Account & Payment -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">💳</span>
+                Account & Payment
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do I need an account to place an order?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        No, you can checkout as a guest. However, creating an account allows you to track orders, save addresses, and access your order history easily.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What payment methods do you accept?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Google Pay. All transactions are secure and encrypted.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Is my payment information secure?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Absolutely. We use industry-standard SSL encryption and never store your complete payment information on our servers. All payments are processed through secure, PCI-compliant payment gateways.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I use a discount code?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! Enter your discount code at checkout. Only one code can be used per order. Codes cannot be combined with other promotions unless specifically stated.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Company -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-4xl mr-4">ℹ️</span>
+                About day one Run
+            </h2>
+            <div class="space-y-4">
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">What is day one Run?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        day one Run is a global running community that organizes free weekly group runs in cities across Europe. We also design and sell performance running apparel. Learn more on our <a href="about.html" class="text-white underline">About page</a>.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">How can I get involved beyond running?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We're always looking for passionate people! Check our <a href="careers.html" class="text-white underline">Careers page</a> for job openings, or contact us about volunteer opportunities, partnerships, or running your own city chapter.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Do you have a mobile app?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        Yes! Download our app (iOS/Android) to register for runs, track your participation, connect with other runners, and shop our collection on-the-go.
+                    </p>
+                </details>
+
+                <details class="faq-item bg-card-dark p-6 border border-gray-800 cursor-pointer">
+                    <summary class="font-bold text-lg">Can I start a day one Run chapter in my city?</summary>
+                    <p class="text-gray-300 mt-4 leading-relaxed">
+                        We'd love to expand! Send us an email at chapters@dayonerun.com with your city, running experience, and why you want to lead a chapter. We provide training, support, and resources.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Still Have Questions -->
+    <section class="py-16 px-6 md:px-12 max-w-4xl mx-auto">
+        <div class="bg-card-dark p-12 border border-gray-800 text-center">
+            <h2 class="text-3xl font-bold mb-4">Still Have Questions?</h2>
+            <p class="text-gray-300 mb-8">We're here to help! Reach out to our friendly support team.</p>
+            <a href="contact.html" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition inline-block">
+                Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // FAQ Search functionality
+        const searchInput = document.getElementById('faq-search');
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            faqItems.forEach(item => {
+                const summary = item.querySelector('summary').textContent.toLowerCase();
+                const content = item.querySelector('p').textContent.toLowerCase();
+                
+                if (summary.includes(searchTerm) || content.includes(searchTerm)) {
+                    item.style.display = 'block';
+                    if (searchTerm.length > 2) {
+                        item.setAttribute('open', '');
+                    }
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

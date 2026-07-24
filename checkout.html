@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar relative z-20 flex items-center justify-between px-6 md:px-12 py-6 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="text-sm text-muted-gray">
+            Secure Checkout 🔒
+        </div>
+    </nav>
+
+    <!-- Checkout Steps -->
+    <div class="py-8 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="flex justify-center items-center gap-4 mb-12">
+            <div class="flex items-center">
+                <div class="w-8 h-8 rounded-full bg-white text-black flex items-center justify-center font-bold text-sm">1</div>
+                <span class="ml-2 font-semibold">Information</span>
+            </div>
+            <div class="w-12 h-0.5 bg-gray-700"></div>
+            <div class="flex items-center opacity-50">
+                <div class="w-8 h-8 rounded-full border-2 border-gray-700 flex items-center justify-center font-bold text-sm">2</div>
+                <span class="ml-2 font-semibold">Payment</span>
+            </div>
+            <div class="w-12 h-0.5 bg-gray-700"></div>
+            <div class="flex items-center opacity-50">
+                <div class="w-8 h-8 rounded-full border-2 border-gray-700 flex items-center justify-center font-bold text-sm">3</div>
+                <span class="ml-2 font-semibold">Review</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Form -->
+    <section class="py-12 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <!-- Form Section -->
+            <div class="lg:col-span-2">
+                <form id="checkout-form" class="space-y-8">
+                    <!-- Contact Information -->
+                    <div class="bg-card-dark p-8 border border-gray-800">
+                        <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Email</label>
+                                <input type="email" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" id="newsletter" class="mr-2">
+                                <label for="newsletter" class="text-sm text-gray-300">Send me news and special offers</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Information -->
+                    <div class="bg-card-dark p-8 border border-gray-800">
+                        <h2 class="text-2xl font-bold mb-6">Shipping Address</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">First Name</label>
+                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Last Name</label>
+                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <label class="block text-sm font-semibold mb-2">Address</label>
+                            <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">City</label>
+                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Postal Code</label>
+                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Country</label>
+                                <select required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                    <option value="">Select Country</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="AT">Austria</option>
+                                    <option value="CH">Switzerland</option>
+                                    <option value="NL">Netherlands</option>
+                                    <option value="FR">France</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <label class="block text-sm font-semibold mb-2">Phone (optional)</label>
+                            <input type="tel" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        </div>
+                    </div>
+
+                    <!-- Payment Information -->
+                    <div class="bg-card-dark p-8 border border-gray-800">
+                        <h2 class="text-2xl font-bold mb-6">Payment Method</h2>
+                        <div class="space-y-4 mb-6">
+                            <label class="flex items-center p-4 border border-gray-700 cursor-pointer hover:border-white transition">
+                                <input type="radio" name="payment" value="card" checked class="mr-3">
+                                <span>Credit / Debit Card</span>
+                            </label>
+                            <label class="flex items-center p-4 border border-gray-700 cursor-pointer hover:border-white transition">
+                                <input type="radio" name="payment" value="paypal" class="mr-3">
+                                <span>PayPal</span>
+                            </label>
+                        </div>
+                        
+                        <div id="card-details" class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Card Number</label>
+                                <input type="text" placeholder="1234 5678 9012 3456" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold mb-2">Expiry Date</label>
+                                    <input type="text" placeholder="MM / YY" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold mb-2">CVV</label>
+                                    <input type="text" placeholder="123" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition w-full">
+                        Complete Order
+                    </button>
+                </form>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="lg:col-span-1">
+                <div class="bg-card-dark p-8 sticky top-24 border border-gray-800">
+                    <h2 class="text-2xl font-bold mb-6">Order Summary</h2>
+                    
+                    <div id="checkout-items" class="space-y-4 mb-6 max-h-64 overflow-y-auto">
+                        <!-- Items will be loaded here -->
+                    </div>
+
+                    <div class="space-y-3 pt-6 border-t border-gray-700">
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-muted-gray">Subtotal</span>
+                            <span id="checkout-subtotal">€0.00</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-muted-gray">Shipping</span>
+                            <span>FREE</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-muted-gray">Tax</span>
+                            <span id="checkout-tax">€0.00</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-700">
+                            <span class="text-xl font-bold">Total</span>
+                            <span class="text-xl font-bold" id="checkout-total">€0.00</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-gray-700">
+                        <div class="flex items-center gap-2 text-sm text-muted-gray mb-2">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Secure SSL encrypted payment</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-muted-gray">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>100% satisfaction guaranteed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Load checkout items
+        function loadCheckoutItems() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const container = document.getElementById('checkout-items');
+            
+            if (cart.length === 0) {
+                window.location.href = 'cart.html';
+                return;
+            }
+            
+            container.innerHTML = cart.map(item => `
+                <div class="flex gap-3 items-center">
+                    <img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-cover">
+                    <div class="flex-1">
+                        <p class="font-semibold text-sm">${item.name}</p>
+                        <p class="text-xs text-muted-gray">Size: ${item.size} × ${item.quantity}</p>
+                    </div>
+                    <p class="font-bold text-sm">€${(item.price * item.quantity).toFixed(2)}</p>
+                </div>
+            `).join('');
+            
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const tax = subtotal * 0.19;
+            const total = subtotal + tax;
+            
+            document.getElementById('checkout-subtotal').textContent = `€${subtotal.toFixed(2)}`;
+            document.getElementById('checkout-tax').textContent = `€${tax.toFixed(2)}`;
+            document.getElementById('checkout-total').textContent = `€${total.toFixed(2)}`;
+        }
+        
+        // Handle form submission
+        document.getElementById('checkout-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simulate payment processing
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.textContent;
+            btn.textContent = 'Processing...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                // Clear cart
+                localStorage.removeItem('cart');
+                // Redirect to success page
+                window.location.href = 'success.html';
+            }, 2000);
+        });
+        
+        // Initialize
+        loadCheckoutItems();
+        updateCartCount();
+    </script>
+</body>
+</html>

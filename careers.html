@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar fixed w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md bg-black/80 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+        <div class="nav-links hidden md:flex gap-12 text-sm font-medium">
+            <a href="index.html#run" class="nav-link hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="nav-link hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="nav-link hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="nav-link hover:text-gray-300 transition">About</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="cart.html" class="hover:text-gray-300 transition relative">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                </svg>
+                <span class="cart-count absolute -top-2 -right-2 bg-accent-red text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+            <button class="mobile-menu-btn md:hidden text-2xl" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu fixed inset-0 bg-black z-[60] hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 text-3xl" aria-label="Close menu">✕</button>
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="index.html#run" class="text-3xl font-bold hover:text-gray-300 transition">Runs</a>
+            <a href="community.html" class="text-3xl font-bold hover:text-gray-300 transition">Community</a>
+            <a href="shop.html" class="text-3xl font-bold hover:text-gray-300 transition">Shop</a>
+            <a href="about.html" class="text-3xl font-bold hover:text-gray-300 transition">About</a>
+            <a href="cart.html" class="text-3xl font-bold hover:text-gray-300 transition">Cart</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="relative h-screen overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=1080&fit=crop" 
+             alt="Team" 
+             class="w-full h-full object-cover opacity-50">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-transparent to-black"></div>
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+            <h1 class="text-6xl md:text-9xl font-black mb-6">Join Our Team</h1>
+            <p class="script-font text-accent-red text-4xl md:text-5xl mb-8">Every day is day one</p>
+            <p class="text-xl text-gray-300 max-w-3xl">
+                We're building the future of running communities. Help us unite runners worldwide.
+            </p>
+        </div>
+    </section>
+
+    <!-- Why Work Here -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <h2 class="text-5xl md:text-7xl font-black mb-16 text-center">Why day one Run?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="text-6xl mb-6">🎯</div>
+                <h3 class="text-2xl font-bold mb-4">Meaningful Impact</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Your work directly impacts thousands of runners building healthier lifestyles and stronger communities.
+                </p>
+            </div>
+            <div class="text-center">
+                <div class="text-6xl mb-6">🌱</div>
+                <h3 class="text-2xl font-bold mb-4">Growth & Learning</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Continuous development opportunities, mentorship programs, and access to industry-leading training.
+                </p>
+            </div>
+            <div class="text-center">
+                <div class="text-6xl mb-6">🤝</div>
+                <h3 class="text-2xl font-bold mb-4">Incredible Team</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Work with passionate, talented people who genuinely care about what they do and each other.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto bg-gradient-to-b from-transparent to-gray-900/20">
+        <h2 class="text-5xl md:text-7xl font-black mb-16 text-center">Benefits & Perks</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">💰</span>
+                    Competitive Compensation
+                </h3>
+                <p class="text-gray-300 text-sm">Fair salaries, equity options, and annual bonuses based on performance.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">🏥</span>
+                    Health & Wellness
+                </h3>
+                <p class="text-gray-300 text-sm">Comprehensive health insurance, mental health support, and gym membership.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">🏖️</span>
+                    Time Off
+                </h3>
+                <p class="text-gray-300 text-sm">30 days paid vacation, public holidays, and flexible sick leave policy.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">🏠</span>
+                    Remote-Friendly
+                </h3>
+                <p class="text-gray-300 text-sm">Hybrid or fully remote options with home office stipend.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">📚</span>
+                    Learning Budget
+                </h3>
+                <p class="text-gray-300 text-sm">€1,500 annual budget for courses, conferences, and professional development.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">👕</span>
+                    Free Gear
+                </h3>
+                <p class="text-gray-300 text-sm">Unlimited access to our latest running apparel and equipment.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">🎉</span>
+                    Team Events
+                </h3>
+                <p class="text-gray-300 text-sm">Regular team runs, quarterly offsites, and annual company retreats.</p>
+            </div>
+            <div class="bg-card-dark p-8 border border-gray-800">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="text-2xl mr-3">👶</span>
+                    Parental Leave
+                </h3>
+                <p class="text-gray-300 text-sm">Generous parental leave policy beyond legal requirements.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Positions -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <h2 class="text-5xl md:text-7xl font-black mb-4 text-center">Open Positions</h2>
+        <p class="text-center text-gray-300 mb-16 text-xl">Join us in building the future of running</p>
+        
+        <div class="space-y-6">
+            <!-- Job 1 -->
+            <div class="bg-card-dark p-8 border border-gray-800 hover:border-white transition-all cursor-pointer">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="text-2xl font-bold">Senior Product Designer</h3>
+                            <span class="text-xs bg-accent-red px-3 py-1 rounded-full font-bold">NEW</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 text-sm text-gray-400">
+                            <span>📍 Berlin or Remote</span>
+                            <span>💼 Full-time</span>
+                            <span>💰 €60k - €85k</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@dayonerun.com?subject=Application: Senior Product Designer" class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition inline-block text-center">
+                        Apply Now
+                    </a>
+                </div>
+                <p class="text-gray-300 mt-4 leading-relaxed">
+                    Shape the visual and interactive experience of our platform. Design intuitive interfaces that inspire runners worldwide.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Figma</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">User Research</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Prototyping</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Design Systems</span>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="bg-card-dark p-8 border border-gray-800 hover:border-white transition-all cursor-pointer">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">Community Manager</h3>
+                        <div class="flex flex-wrap gap-3 text-sm text-gray-400">
+                            <span>📍 Munich</span>
+                            <span>💼 Full-time</span>
+                            <span>💰 €45k - €55k</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@dayonerun.com?subject=Application: Community Manager" class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition inline-block text-center">
+                        Apply Now
+                    </a>
+                </div>
+                <p class="text-gray-300 mt-4 leading-relaxed">
+                    Build and nurture our running community. Organize events, engage members, and create meaningful connections.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Event Planning</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Social Media</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Content Creation</span>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="bg-card-dark p-8 border border-gray-800 hover:border-white transition-all cursor-pointer">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">Full-Stack Developer</h3>
+                        <div class="flex flex-wrap gap-3 text-sm text-gray-400">
+                            <span>📍 Remote (EU)</span>
+                            <span>💼 Full-time</span>
+                            <span>💰 €55k - €75k</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@dayonerun.com?subject=Application: Full-Stack Developer" class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition inline-block text-center">
+                        Apply Now
+                    </a>
+                </div>
+                <p class="text-gray-300 mt-4 leading-relaxed">
+                    Build scalable features for our e-commerce platform and mobile apps. Work with modern tech stack.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">React</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Node.js</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">PostgreSQL</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">AWS</span>
+                </div>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="bg-card-dark p-8 border border-gray-800 hover:border-white transition-all cursor-pointer">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="text-2xl font-bold">E-Commerce Manager</h3>
+                            <span class="text-xs bg-accent-red px-3 py-1 rounded-full font-bold">NEW</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 text-sm text-gray-400">
+                            <span>📍 Berlin</span>
+                            <span>💼 Full-time</span>
+                            <span>💰 €50k - €65k</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@dayonerun.com?subject=Application: E-Commerce Manager" class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition inline-block text-center">
+                        Apply Now
+                    </a>
+                </div>
+                <p class="text-gray-300 mt-4 leading-relaxed">
+                    Drive online sales strategy, optimize conversion rates, and manage our digital storefront.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Analytics</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">CRO</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">SEO</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Email Marketing</span>
+                </div>
+            </div>
+
+            <!-- Job 5 -->
+            <div class="bg-card-dark p-8 border border-gray-800 hover:border-white transition-all cursor-pointer">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">Customer Success Lead</h3>
+                        <div class="flex flex-wrap gap-3 text-sm text-gray-400">
+                            <span>📍 Remote (EU)</span>
+                            <span>💼 Full-time</span>
+                            <span>💰 €42k - €52k</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@dayonerun.com?subject=Application: Customer Success Lead" class="btn-primary bg-white text-black px-8 py-3 font-bold text-sm hover:bg-gray-200 transition inline-block text-center">
+                        Apply Now
+                    </a>
+                </div>
+                <p class="text-gray-300 mt-4 leading-relaxed">
+                    Ensure our customers have exceptional experiences. Build processes, lead support team.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Zendesk</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Team Leadership</span>
+                    <span class="text-xs bg-gray-800 px-3 py-1 rounded">Process Design</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-16">
+            <p class="text-gray-300 mb-6">Don't see a perfect match? We're always looking for talented people.</p>
+            <a href="mailto:careers@dayonerun.com?subject=General Application" class="text-white font-semibold hover:text-gray-300 transition inline-flex items-center">
+                Send us your resume anyway <span class="ml-2">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Hiring Process -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-gray-800">
+        <h2 class="text-5xl md:text-7xl font-black mb-16 text-center">Our Hiring Process</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center font-bold text-2xl mx-auto mb-4">1</div>
+                <h3 class="font-bold text-lg mb-2">Apply</h3>
+                <p class="text-sm text-gray-300">Submit your application and tell us why you're excited about day one Run</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center font-bold text-2xl mx-auto mb-4">2</div>
+                <h3 class="font-bold text-lg mb-2">Phone Screen</h3>
+                <p class="text-sm text-gray-300">30-minute chat with our recruiter to discuss your background and goals</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center font-bold text-2xl mx-auto mb-4">3</div>
+                <h3 class="font-bold text-lg mb-2">Team Interviews</h3>
+                <p class="text-sm text-gray-300">Meet your potential colleagues and show us what you can do</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center font-bold text-2xl mx-auto mb-4">4</div>
+                <h3 class="font-bold text-lg mb-2">Offer</h3>
+                <p class="text-sm text-gray-300">We make our decision quickly—usually within a week</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <h2 class="text-5xl md:text-7xl font-black mb-4 text-center">Our Values</h2>
+        <p class="text-center text-gray-300 mb-16 text-xl">What drives us every day</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-card-dark p-10 border border-gray-800">
+                <h3 class="text-2xl font-bold mb-4">Every Day is Day One</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    We embrace fresh perspectives, continuous learning, and the belief that we can always improve and innovate.
+                </p>
+            </div>
+            <div class="bg-card-dark p-10 border border-gray-800">
+                <h3 class="text-2xl font-bold mb-4">Community First</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Everything we do serves our community. Their success is our success.
+                </p>
+            </div>
+            <div class="bg-card-dark p-10 border border-gray-800">
+                <h3 class="text-2xl font-bold mb-4">Inclusive by Design</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    We celebrate diversity and actively work to create an environment where everyone belongs.
+                </p>
+            </div>
+            <div class="bg-card-dark p-10 border border-gray-800">
+                <h3 class="text-2xl font-bold mb-4">Move with Purpose</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    We're agile and decisive. We test, learn, and iterate quickly without sacrificing quality.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto text-center">
+        <h2 class="text-5xl md:text-7xl font-black mb-8">Ready to Run With Us?</h2>
+        <p class="text-xl text-gray-300 mb-12 max-w-3xl mx-auto">
+            Join a team that's passionate about building community, promoting wellness, and redefining what running can be.
+        </p>
+        <a href="mailto:careers@dayonerun.com" class="btn-cta bg-white text-black px-16 py-5 font-bold text-lg hover:bg-gray-200 transition inline-block">
+            Start Your Application
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved. | Equal Opportunity Employer</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

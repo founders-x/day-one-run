@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - day one Run</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="nav-bar relative z-20 flex items-center justify-between px-6 md:px-12 py-6 border-b border-gray-800">
+        <div class="logo text-2xl font-bold tracking-tight">
+            <a href="index.html" class="lowercase">day one</a>
+        </div>
+    </nav>
+
+    <!-- Success Message -->
+    <section class="py-24 px-6 md:px-12 max-w-4xl mx-auto min-h-screen flex items-center justify-center">
+        <div class="text-center">
+            <div class="w-24 h-24 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-8 animate-bounce-slow">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                </svg>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-black mb-6">Order Confirmed!</h1>
+            <p class="text-xl text-gray-300 mb-4">Thank you for your purchase</p>
+            <p class="text-muted-gray mb-12">
+                Order #DR-<span id="order-number"></span><br>
+                Confirmation email sent to your inbox
+            </p>
+
+            <div class="bg-card-dark p-8 mb-12 text-left max-w-2xl mx-auto border border-gray-800">
+                <h2 class="text-2xl font-bold mb-6">What's Next?</h2>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-accent-red flex items-center justify-center flex-shrink-0 mt-1">
+                            <span class="text-sm font-bold">1</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">Order Processing</p>
+                            <p class="text-sm text-muted-gray">We're preparing your items for shipment</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center flex-shrink-0 mt-1">
+                            <span class="text-sm font-bold">2</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">Shipping</p>
+                            <p class="text-sm text-muted-gray">Your order will ship within 2-3 business days</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center flex-shrink-0 mt-1">
+                            <span class="text-sm font-bold">3</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">Delivery</p>
+                            <p class="text-sm text-muted-gray">Estimated delivery in 5-7 business days</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="shop.html" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition inline-block">
+                    Continue Shopping
+                </a>
+                <a href="index.html" class="px-12 py-4 border border-white font-bold text-sm hover:bg-white hover:text-black transition inline-block">
+                    Back to Home
+                </a>
+            </div>
+
+            <div class="mt-16 pt-16 border-t border-gray-800">
+                <p class="script-font text-accent-red text-5xl mb-4">day one</p>
+                <p class="text-muted-gray">Join us for a community run</p>
+                <a href="community.html" class="text-white hover:text-gray-300 transition inline-flex items-center mt-4">
+                    View Upcoming Runs <span class="ml-2">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs text-muted-gray">© 2026 day one Run. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Generate random order number
+        document.getElementById('order-number').textContent = Math.floor(100000 + Math.random() * 900000);
+        
+        // Animate check mark
+        setTimeout(() => {
+            document.querySelector('.animate-bounce-slow').classList.remove('animate-bounce-slow');
+        }, 2000);
+    </script>
+</body>
+</html>
