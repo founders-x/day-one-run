@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shop - day one Run</title>
+    <meta name="description" content="Shop performance running apparel and accessories from day one Run — jackets, tops, pants, and gear tested on the streets and built for the community.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -410,6 +411,8 @@
             <li><a href="privacy-policy.html" class="text-muted-gray hover:text-white transition">Privacy Policy</a></li>
             <li><a href="terms-of-service.html" class="text-muted-gray hover:text-white transition">Terms of Service</a></li>
         </ul>
+    </div>
+</div>
     </footer>
 
     <script src="js/script.js"></script>
@@ -499,7 +502,22 @@
         productCards.forEach(card => {
             card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
         });
-        
+
+        // Apply category from URL (e.g. shop.html?category=pants)
+        const urlParams = new URLSearchParams(window.location.search);
+        const requestedCategory = urlParams.get('category');
+        const matchingBtn = requestedCategory && Array.from(filterBtns).find(b => b.dataset.category === requestedCategory);
+
+        if (matchingBtn) {
+            filterBtns.forEach(b => {
+                b.classList.remove('active', 'border-white');
+                b.classList.add('border-gray-700');
+            });
+            matchingBtn.classList.add('active', 'border-white');
+            matchingBtn.classList.remove('border-gray-700');
+            filterProducts(requestedCategory);
+        }
+
         // Initialize cart count
         updateCartCount();
     </script>

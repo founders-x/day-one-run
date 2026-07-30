@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Run Details - day one Run</title>
+    <meta name="description" content="Join a day one Run community run — free weekly 5-7km group runs across Berlin, Munich, Frankfurt, and Düsseldorf. All levels welcome.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -63,8 +64,8 @@
             <!-- Left Column - Details -->
             <div>
                 <div class="flex items-center gap-3 mb-6">
-                    <span class="text-xs bg-accent-red px-4 py-2 rounded-full font-bold uppercase">Filling Fast</span>
-                    <span class="text-xs bg-green-600 px-4 py-2 rounded-full font-bold uppercase">24 Spots Left</span>
+                    <span id="run-status-badge" class="text-xs bg-accent-red px-4 py-2 rounded-full font-bold uppercase">Filling Fast</span>
+                    <span id="run-spots-badge" class="text-xs bg-green-600 px-4 py-2 rounded-full font-bold uppercase">24 Spots Left</span>
                 </div>
                 
                 <h2 id="run-title" class="text-4xl md:text-5xl font-black mb-8">Berlin Community Run</h2>
@@ -116,12 +117,8 @@
 
                 <div class="mb-8 bg-card-dark p-8 border border-gray-800">
                     <h3 class="text-2xl font-bold mb-4">About This Run</h3>
-                    <p class="text-gray-300 leading-relaxed mb-4">
-                        Join us for an unforgettable evening run through the heart of Berlin. This is more than just a run—it's a chance to connect with fellow runners, explore beautiful routes, and be part of a growing community.
-                    </p>
-                    <p class="text-gray-300 leading-relaxed mb-4">
-                        We'll start at the iconic Brandenburg Gate, wind through the Tiergarten, and finish with refreshments and conversation at a local café.
-                    </p>
+                    <p id="run-about-1" class="text-gray-300 leading-relaxed mb-4"></p>
+                    <p id="run-about-2" class="text-gray-300 leading-relaxed mb-4"></p>
                     <p class="text-gray-300 leading-relaxed">
                         <strong>Perfect for all levels.</strong> We run together, we finish together. Bring your energy, bring your friends, and let's make every stride count.
                     </p>
@@ -220,28 +217,28 @@
                 <form id="run-registration-form" class="space-y-6">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label class="block text-sm font-semibold mb-2">First Name *</label>
-                            <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            <label for="reg-first-name" class="block text-sm font-semibold mb-2">First Name *</label>
+                            <input type="text" id="reg-first-name" name="firstName" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                         </div>
                         <div>
-                            <label class="block text-sm font-semibold mb-2">Last Name *</label>
-                            <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            <label for="reg-last-name" class="block text-sm font-semibold mb-2">Last Name *</label>
+                            <input type="text" id="reg-last-name" name="lastName" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                         </div>
                     </div>
-                    
+
                     <div>
-                        <label class="block text-sm font-semibold mb-2">Email *</label>
-                        <input type="email" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        <label for="reg-email" class="block text-sm font-semibold mb-2">Email *</label>
+                        <input type="email" id="reg-email" name="email" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                     </div>
-                    
+
                     <div>
-                        <label class="block text-sm font-semibold mb-2">Phone (optional)</label>
-                        <input type="tel" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        <label for="reg-phone" class="block text-sm font-semibold mb-2">Phone (optional)</label>
+                        <input type="tel" id="reg-phone" name="phone" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                     </div>
-                    
+
                     <div>
-                        <label class="block text-sm font-semibold mb-2">Running Experience *</label>
-                        <select required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        <label for="reg-experience" class="block text-sm font-semibold mb-2">Running Experience *</label>
+                        <select id="reg-experience" name="experience" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             <option value="">Select your level</option>
                             <option value="beginner">Beginner (0-6 months)</option>
                             <option value="intermediate">Intermediate (6 months - 2 years)</option>
@@ -249,26 +246,26 @@
                             <option value="expert">Expert (Competitive runner)</option>
                         </select>
                     </div>
-                    
+
                     <div>
-                        <label class="block text-sm font-semibold mb-2">Emergency Contact Name *</label>
-                        <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
-                    </div>
-                    
-                    <div>
-                        <label class="block text-sm font-semibold mb-2">Emergency Contact Phone *</label>
-                        <input type="tel" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                        <label for="reg-emergency-name" class="block text-sm font-semibold mb-2">Emergency Contact Name *</label>
+                        <input type="text" id="reg-emergency-name" name="emergencyName" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                     </div>
 
                     <div>
-                        <label class="block text-sm font-semibold mb-2">Any medical conditions we should know about?</label>
-                        <textarea class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition h-24 resize-none"></textarea>
+                        <label for="reg-emergency-phone" class="block text-sm font-semibold mb-2">Emergency Contact Phone *</label>
+                        <input type="tel" id="reg-emergency-phone" name="emergencyPhone" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                     </div>
-                    
+
+                    <div>
+                        <label for="reg-medical" class="block text-sm font-semibold mb-2">Any medical conditions we should know about?</label>
+                        <textarea id="reg-medical" name="medical" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition h-24 resize-none"></textarea>
+                    </div>
+
                     <div class="flex items-start">
-                        <input type="checkbox" required class="mt-1 mr-3">
-                        <label class="text-sm text-gray-300">
-                            I agree to the <a href="#" class="text-white underline">terms and conditions</a> and understand the physical demands of this run. I confirm I am in good health and able to participate.
+                        <input type="checkbox" id="reg-terms" name="agreeTerms" required class="mt-1 mr-3">
+                        <label for="reg-terms" class="text-sm text-gray-300">
+                            I agree to the <a href="terms-of-service.html" target="_blank" class="text-white underline">terms and conditions</a> and understand the physical demands of this run. I confirm I am in good health and able to participate.
                         </label>
                     </div>
                     
@@ -283,41 +280,7 @@
         <!-- Other Upcoming Runs -->
         <div class="border-t border-gray-800 pt-20">
             <h2 class="text-4xl font-black mb-12">Other Upcoming Runs</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <a href="run-details.html?city=frankfurt" class="bg-card-dark p-8 hover-scale block border border-transparent hover:border-gray-700 transition-all group">
-                    <div class="flex items-center justify-between mb-4">
-                        <h4 class="text-2xl font-bold">Frankfurt</h4>
-                        <span class="text-xs bg-green-600 px-3 py-1 rounded-full font-bold">OPEN</span>
-                    </div>
-                    <p class="text-muted-gray mb-2">📅 July 22, 2026</p>
-                    <p class="text-muted-gray mb-6">🕐 6:00 PM CET</p>
-                    <span class="text-white font-medium inline-flex items-center group-hover:text-gray-300 transition">
-                        View Details <span class="ml-2">→</span>
-                    </span>
-                </a>
-                <a href="run-details.html?city=munich" class="bg-card-dark p-8 hover-scale block border border-transparent hover:border-gray-700 transition-all group">
-                    <div class="flex items-center justify-between mb-4">
-                        <h4 class="text-2xl font-bold">Munich</h4>
-                        <span class="text-xs bg-green-600 px-3 py-1 rounded-full font-bold">OPEN</span>
-                    </div>
-                    <p class="text-muted-gray mb-2">📅 July 29, 2026</p>
-                    <p class="text-muted-gray mb-6">🕐 6:00 PM CET</p>
-                    <span class="text-white font-medium inline-flex items-center group-hover:text-gray-300 transition">
-                        View Details <span class="ml-2">→</span>
-                    </span>
-                </a>
-                <a href="run-details.html?city=dusseldorf" class="bg-card-dark p-8 hover-scale block border border-transparent hover:border-gray-700 transition-all group">
-                    <div class="flex items-center justify-between mb-4">
-                        <h4 class="text-2xl font-bold">Düsseldorf</h4>
-                        <span class="text-xs bg-green-600 px-3 py-1 rounded-full font-bold">OPEN</span>
-                    </div>
-                    <p class="text-muted-gray mb-2">📅 August 5, 2026</p>
-                    <p class="text-muted-gray mb-6">🕐 6:00 PM CET</p>
-                    <span class="text-white font-medium inline-flex items-center group-hover:text-gray-300 transition">
-                        View Details <span class="ml-2">→</span>
-                    </span>
-                </a>
-            </div>
+            <div id="other-runs" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
         </div>
     </section>
 
@@ -338,34 +301,50 @@
         const cityData = {
             berlin: {
                 name: 'Berlin',
-                date: 'July 15, 2026',
+                date: 'August 12, 2026',
                 time: '6:00 PM CET',
                 meeting: 'Brandenburg Gate',
-                image: 'https://images.unsplash.com/photo-1560969184-10fe8719e047?w=1920&h=600&fit=crop'
-            },
-            munich: {
-                name: 'Munich',
-                date: 'July 29, 2026',
-                time: '6:00 PM CET',
-                meeting: 'Marienplatz',
-                image: 'https://images.unsplash.com/photo-1595867818082-083862f3d630?w=1920&h=600&fit=crop'
+                image: 'https://images.unsplash.com/photo-1560969184-10fe8719e047?w=1920&h=600&fit=crop',
+                status: 'FILLING FAST',
+                spotsLeft: 24,
+                about1: "Join us for an unforgettable evening run through the heart of Berlin. This is more than just a run—it's a chance to connect with fellow runners, explore beautiful routes, and be part of a growing community.",
+                about2: "We'll start at the iconic Brandenburg Gate, wind through the Tiergarten, and finish with refreshments and conversation at a local café."
             },
             frankfurt: {
                 name: 'Frankfurt',
-                date: 'July 22, 2026',
+                date: 'August 19, 2026',
                 time: '6:00 PM CET',
                 meeting: 'Römerberg',
-                image: 'https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=1920&h=600&fit=crop'
+                image: 'https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=1920&h=600&fit=crop',
+                status: 'OPEN',
+                spotsLeft: 41,
+                about1: "Join us for an unforgettable evening run through the heart of Frankfurt. This is more than just a run—it's a chance to connect with fellow runners, explore beautiful routes, and be part of a growing community.",
+                about2: "We'll start at the historic Römerberg square, follow the banks of the Main river, and finish with refreshments and conversation at a local café."
+            },
+            munich: {
+                name: 'Munich',
+                date: 'August 26, 2026',
+                time: '6:00 PM CET',
+                meeting: 'Marienplatz',
+                image: 'https://images.unsplash.com/photo-1595867818082-083862f3d630?w=1920&h=600&fit=crop',
+                status: 'OPEN',
+                spotsLeft: 38,
+                about1: "Join us for an unforgettable evening run through the heart of Munich. This is more than just a run—it's a chance to connect with fellow runners, explore beautiful routes, and be part of a growing community.",
+                about2: "We'll start at the lively Marienplatz, wind through the English Garden, and finish with refreshments and conversation at a local café."
             },
             dusseldorf: {
                 name: 'Düsseldorf',
-                date: 'August 5, 2026',
+                date: 'September 2, 2026',
                 time: '6:00 PM CET',
                 meeting: 'Rhine Promenade',
-                image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1920&h=600&fit=crop'
+                image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1920&h=600&fit=crop',
+                status: 'OPEN',
+                spotsLeft: 47,
+                about1: "Join us for an unforgettable evening run through the heart of Düsseldorf. This is more than just a run—it's a chance to connect with fellow runners, explore beautiful routes, and be part of a growing community.",
+                about2: "We'll start along the scenic Rhine Promenade, wind through the Altstadt, and finish with refreshments and conversation at a local café."
             }
         };
-        
+
         // Update page with city data
         const data = cityData[city] || cityData.berlin;
         document.getElementById('city-name').textContent = data.name;
@@ -375,7 +354,35 @@
         document.getElementById('meeting-point').textContent = data.meeting;
         document.getElementById('city-hero-image').src = data.image;
         document.getElementById('modal-city').textContent = data.name;
-        
+        document.getElementById('run-about-1').textContent = data.about1;
+        document.getElementById('run-about-2').textContent = data.about2;
+
+        const statusBadge = document.getElementById('run-status-badge');
+        statusBadge.textContent = data.status;
+        statusBadge.classList.toggle('bg-accent-red', data.status === 'FILLING FAST');
+        statusBadge.classList.toggle('bg-green-600', data.status !== 'FILLING FAST');
+        document.getElementById('run-spots-badge').textContent = `${data.spotsLeft} Spots Left`;
+
+        // Other Upcoming Runs: every city except the one currently shown
+        document.getElementById('other-runs').innerHTML = Object.keys(cityData)
+            .filter(key => key !== city)
+            .map(key => {
+                const c = cityData[key];
+                return `
+                    <a href="run-details.html?city=${key}" class="bg-card-dark p-8 hover-scale block border border-transparent hover:border-gray-700 transition-all group">
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="text-2xl font-bold">${c.name}</h4>
+                            <span class="text-xs ${c.status === 'FILLING FAST' ? 'bg-accent-red' : 'bg-green-600'} px-3 py-1 rounded-full font-bold">${c.status}</span>
+                        </div>
+                        <p class="text-muted-gray mb-2">📅 ${c.date}</p>
+                        <p class="text-muted-gray mb-6">🕐 ${c.time}</p>
+                        <span class="text-white font-medium inline-flex items-center group-hover:text-gray-300 transition">
+                            View Details <span class="ml-2">→</span>
+                        </span>
+                    </a>
+                `;
+            }).join('');
+
         // Update page title
         document.title = `${data.name} Run - day one Run`;
         
@@ -404,11 +411,11 @@
         
         form.addEventListener('submit', (e) => {
             e.preventDefault();
-            
+
             const formData = new FormData(form);
-            const firstName = formData.get('First Name');
-            
-            alert(`Registration successful for ${data.name} run! Check your email for confirmation.`);
+            const firstName = formData.get('firstName');
+
+            alert(`Thanks, ${firstName}! Registration successful for the ${data.name} run. Check your email for confirmation.`);
             modal.classList.add('hidden');
             document.body.style.overflow = 'auto';
             form.reset();

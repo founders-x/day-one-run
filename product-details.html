@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Details - day one Run</title>
+    <meta name="description" content="Shop premium running apparel and accessories from day one Run — performance jackets, tops, pants, and gear designed for the community.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -50,7 +51,7 @@
             <span class="text-muted-gray">/</span>
             <a href="shop.html" class="text-muted-gray hover:text-white transition">Shop</a>
             <span class="text-muted-gray">/</span>
-            <span class="text-white">Performance Jacket</span>
+            <span id="product-breadcrumb" class="text-white">Performance Jacket</span>
         </div>
     </div>
 
@@ -64,41 +65,28 @@
                          alt="Product" 
                          class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
                 </div>
-                <div class="grid grid-cols-4 gap-4">
-                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200&h=200&fit=crop" 
-                         alt="Thumbnail 1" 
-                         class="thumbnail w-full h-24 object-cover cursor-pointer border-2 border-white opacity-100 hover:opacity-75 transition">
-                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200&h=200&fit=crop" 
-                         alt="Thumbnail 2" 
-                         class="thumbnail w-full h-24 object-cover cursor-pointer border-2 border-gray-700 opacity-50 hover:opacity-75 transition">
-                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=200&h=200&fit=crop" 
-                         alt="Thumbnail 3" 
-                         class="thumbnail w-full h-24 object-cover cursor-pointer border-2 border-gray-700 opacity-50 hover:opacity-75 transition">
-                    <img src="https://images.unsplash.com/photo-1525450824194-68c44f72a9e6?w=200&h=200&fit=crop" 
-                         alt="Thumbnail 4" 
-                         class="thumbnail w-full h-24 object-cover cursor-pointer border-2 border-gray-700 opacity-50 hover:opacity-75 transition">
-                </div>
+                <div id="thumbnails" class="grid grid-cols-4 gap-4"></div>
             </div>
 
             <!-- Right Column - Details -->
             <div>
-                <div class="mb-4">
-                    <span class="inline-block bg-accent-red text-white px-3 py-1 text-xs font-bold uppercase">New Arrival</span>
+                <div id="product-tag-wrap" class="mb-4">
+                    <span id="product-tag" class="inline-block bg-accent-red text-white px-3 py-1 text-xs font-bold uppercase">New Arrival</span>
                 </div>
                 <h1 id="product-name" class="text-4xl md:text-5xl font-black mb-4">Performance Jacket</h1>
                 <div class="flex items-center gap-4 mb-6">
-                    <p class="text-3xl font-bold">€129.00</p>
+                    <p id="product-price" class="text-3xl font-bold">€129.00</p>
                     <div class="flex items-center gap-1">
                         <span class="text-yellow-500">★★★★★</span>
-                        <span class="text-sm text-muted-gray ml-2">(47 reviews)</span>
+                        <span id="product-review-count" class="text-sm text-muted-gray ml-2">(47 reviews)</span>
                     </div>
                 </div>
-                
+
                 <div class="mb-8 pb-8 border-b border-gray-800">
-                    <p class="text-gray-300 leading-relaxed mb-4">
+                    <p id="product-desc-1" class="text-gray-300 leading-relaxed mb-4">
                         Engineered for peak performance in all conditions. This jacket combines cutting-edge fabric technology with a sleek, minimalist design. Windproof, water-resistant, and incredibly breathable.
                     </p>
-                    <p class="text-gray-300 leading-relaxed">
+                    <p id="product-desc-2" class="text-gray-300 leading-relaxed">
                         Features include reflective details for low-light visibility, zippered pockets for secure storage, and an adjustable hood for custom fit.
                     </p>
                 </div>
@@ -173,42 +161,17 @@
                 <!-- Product Features -->
                 <div class="mb-8 pb-8 border-b border-gray-800">
                     <h3 class="text-xl font-bold mb-4">Key Features</h3>
-                    <ul class="space-y-2">
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">Windproof & Water-Resistant Outer Shell</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">Strategic Breathable Mesh Panels</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">360° Reflective Details for Visibility</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">Adjustable Hood with Elastic Binding</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">Secure Zippered Pockets (Phone Safe)</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-accent-red mr-3 mt-1">✓</span>
-                            <span class="text-gray-300">Lightweight Packable Design</span>
-                        </li>
-                    </ul>
+                    <ul id="product-features" class="space-y-2"></ul>
                 </div>
 
                 <!-- Material & Care -->
                 <div>
                     <h3 class="text-xl font-bold mb-4">Material & Care</h3>
                     <div class="space-y-2 text-sm">
-                        <p class="text-gray-300"><strong>Fabric:</strong> 85% Polyester, 15% Elastane</p>
-                        <p class="text-gray-300"><strong>Lining:</strong> 100% Recycled Polyester Mesh</p>
-                        <p class="text-gray-300"><strong>Care:</strong> Machine wash cold, tumble dry low</p>
-                        <p class="text-gray-300"><strong>Origin:</strong> Designed in Berlin, Made in Portugal</p>
+                        <p class="text-gray-300"><strong>Fabric:</strong> <span id="material-fabric"></span></p>
+                        <p class="text-gray-300"><strong>Lining:</strong> <span id="material-lining"></span></p>
+                        <p class="text-gray-300"><strong>Care:</strong> <span id="material-care"></span></p>
+                        <p class="text-gray-300"><strong>Origin:</strong> <span id="material-origin"></span></p>
                     </div>
                 </div>
             </div>
@@ -278,7 +241,7 @@
                         <span class="text-yellow-500">★★★★★</span>
                     </div>
                     <p class="text-gray-300 mb-4 leading-relaxed">
-                        "Best running jacket I've ever owned. The fit is perfect, and it keeps me warm without overheating. Love it!"
+                        "Best piece of running gear I've ever owned. The fit is perfect, and the quality is obvious the moment you put it on. Love it!"
                     </p>
                     <div class="flex items-center gap-3">
                         <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-bold text-sm">
@@ -312,7 +275,7 @@
                         <span class="text-yellow-500">★★★★☆</span>
                     </div>
                     <p class="text-gray-300 mb-4 leading-relaxed">
-                        "Great jacket overall. Only wish the pockets were slightly larger. Quality is top-notch though!"
+                        "Great product overall. Only wish it came in a couple more colors. Quality is top-notch though!"
                     </p>
                     <div class="flex items-center gap-3">
                         <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-bold text-sm">
@@ -330,48 +293,7 @@
         <!-- Related Products -->
         <div class="border-t border-gray-800 pt-20">
             <h2 class="text-4xl font-black mb-12">You May Also Like</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-                <a href="product-details.html?id=2" class="hover-scale block group">
-                    <div class="relative overflow-hidden mb-4">
-                        <img src="https://images.unsplash.com/photo-1623874514711-0f321325f318?w=400&h=500&fit=crop" 
-                             alt="Product" 
-                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
-                    </div>
-                    <p class="text-sm font-semibold mb-1">Training Tank</p>
-                    <p class="text-muted-gray text-xs mb-2">Moisture-Wicking</p>
-                    <p class="font-bold text-sm">€45.00</p>
-                </a>
-                <a href="product-details.html?id=3" class="hover-scale block group">
-                    <div class="relative overflow-hidden mb-4">
-                        <img src="https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=400&h=500&fit=crop" 
-                             alt="Product" 
-                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
-                    </div>
-                    <p class="text-sm font-semibold mb-1">Long Sleeve Tee</p>
-                    <p class="text-muted-gray text-xs mb-2">Thermal Protection</p>
-                    <p class="font-bold text-sm">€65.00</p>
-                </a>
-                <a href="product-details.html?id=5" class="hover-scale block group">
-                    <div class="relative overflow-hidden mb-4">
-                        <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=400&h=500&fit=crop" 
-                             alt="Product" 
-                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
-                    </div>
-                    <p class="text-sm font-semibold mb-1">Running Pants</p>
-                    <p class="text-muted-gray text-xs mb-2">Lightweight & Flexible</p>
-                    <p class="font-bold text-sm">€89.00</p>
-                </a>
-                <a href="product-details.html?id=7" class="hover-scale block group">
-                    <div class="relative overflow-hidden mb-4">
-                        <img src="https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=400&h=500&fit=crop" 
-                             alt="Product" 
-                             class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
-                    </div>
-                    <p class="text-sm font-semibold mb-1">Running Cap</p>
-                    <p class="text-muted-gray text-xs mb-2">UV Protection</p>
-                    <p class="font-bold text-sm">€29.00</p>
-                </a>
-            </div>
+            <div id="related-products" class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8"></div>
         </div>
     </section>
 
@@ -425,14 +347,137 @@
             <li><a href="privacy-policy.html" class="text-muted-gray hover:text-white transition">Privacy Policy</a></li>
             <li><a href="terms-of-service.html" class="text-muted-gray hover:text-white transition">Terms of Service</a></li>
         </ul>
+    </div>
+</div>
     </footer>
 
     <script src="js/script.js"></script>
     <script>
+        // ===== PRODUCT CATALOG =====
+        const productData = {
+            1: { name: 'Performance Jacket', price: 129.00, category: 'Jackets', tag: 'New Arrival', tagline: 'Windproof & Breathable', photo: 'photo-1551028719-00167b16eac5', reviews: 47,
+                desc: ['Engineered for peak performance in all conditions. This jacket combines cutting-edge fabric technology with a sleek, minimalist design. Windproof, water-resistant, and incredibly breathable.', 'Features include reflective details for low-light visibility, zippered pockets for secure storage, and an adjustable hood for custom fit.'],
+                features: ['Windproof & Water-Resistant Outer Shell', 'Strategic Breathable Mesh Panels', '360° Reflective Details for Visibility', 'Adjustable Hood with Elastic Binding'],
+                material: { fabric: '85% Polyester, 15% Elastane', lining: '100% Recycled Polyester Mesh', care: 'Machine wash cold, tumble dry low', origin: 'Designed in Berlin, Made in Portugal' } },
+            2: { name: 'Training Tank', price: 45.00, category: 'Tops', tag: null, tagline: 'Moisture-Wicking', photo: 'photo-1623874514711-0f321325f318', reviews: 32,
+                desc: ['Built for high-intensity workouts and warm-weather runs. Moisture-wicking fabric pulls sweat away from your skin, keeping you cool, dry, and focused on your pace.', 'Features a relaxed athletic cut, breathable mesh side panels, and flatlock seams that won’t chafe on long runs.'],
+                features: ['Ultra-Lightweight Moisture-Wicking Fabric', 'Breathable Mesh Side Panels', 'Flatlock Seams to Prevent Chafing', 'Relaxed Athletic Fit'],
+                material: { fabric: '92% Polyester, 8% Elastane', lining: 'N/A', care: 'Machine wash cold, do not bleach', origin: 'Designed in Berlin, Made in Portugal' } },
+            3: { name: 'Long Sleeve Tee', price: 65.00, category: 'Tops', tag: null, tagline: 'Thermal Protection', photo: 'photo-1622445275463-afa2ab738c34', reviews: 28,
+                desc: ['Your go-to layer for cooler mornings and evening runs. Thermal-brushed interior traps warmth without adding bulk, so you can move freely mile after mile.', 'Features thumbhole cuffs to keep your hands warm, a reflective back logo for visibility, and a four-way stretch fabric blend.'],
+                features: ['Thermal-Brushed Interior for Warmth', 'Thumbhole Cuffs', 'Reflective Back Logo for Visibility', 'Four-Way Stretch Fabric Blend'],
+                material: { fabric: '88% Polyester, 12% Elastane (Brushed)', lining: 'N/A', care: 'Machine wash cold, tumble dry low', origin: 'Designed in Berlin, Made in Portugal' } },
+            4: { name: 'Essential Tee', price: 39.00, category: 'Tops', tag: 'Bestseller', tagline: 'Everyday Comfort', photo: 'photo-1583743814966-8936f5b7be1a', reviews: 64,
+                desc: ['The everyday staple every runner needs. Soft, breathable cotton-blend fabric that’s just as comfortable on rest days as it is on race day.', 'Features a classic crew neck, tagless label for zero irritation, and a durable double-stitched hem.'],
+                features: ['Soft Cotton-Blend Fabric', 'Tagless Label for Zero Irritation', 'Classic Crew Neck Fit', 'Durable Double-Stitched Hem'],
+                material: { fabric: '60% Cotton, 40% Recycled Polyester', lining: 'N/A', care: 'Machine wash cold, tumble dry low', origin: 'Designed in Berlin, Made in Portugal' } },
+            5: { name: 'Running Pants', price: 89.00, category: 'Pants', tag: null, tagline: 'Lightweight & Flexible', photo: 'photo-1594633313593-bab3825d0caf', reviews: 41,
+                desc: ['Lightweight, flexible pants designed to move the way you do. Four-way stretch fabric and a tapered fit keep you streamlined from warm-up to cool-down.', 'Features a zippered side pocket for keys and cards, an adjustable drawstring waist, and reflective ankle detailing.'],
+                features: ['Four-Way Stretch Performance Fabric', 'Zippered Side Pocket for Essentials', 'Adjustable Drawstring Waist', 'Reflective Ankle Detailing'],
+                material: { fabric: '87% Polyester, 13% Elastane', lining: 'Mesh Brief Lining', care: 'Machine wash cold, hang dry', origin: 'Designed in Berlin, Made in Portugal' } },
+            6: { name: 'Training Shorts', price: 55.00, category: 'Pants', tag: null, tagline: 'Maximum Mobility', photo: 'photo-1506629082955-511b1aa562c8', reviews: 19,
+                desc: ['Built for maximum mobility on speed days and long runs alike. A featherlight, quick-dry fabric moves with every stride without ever feeling restrictive.', 'Features a built-in liner, a secure zip pocket, and a 5-inch inseam for unrestricted range of motion.'],
+                features: ['Featherlight Quick-Dry Fabric', 'Built-In Brief Liner', 'Secure Zip Pocket', '5-Inch Inseam for Full Mobility'],
+                material: { fabric: '90% Polyester, 10% Elastane', lining: 'Mesh Brief Lining', care: 'Machine wash cold, hang dry', origin: 'Designed in Berlin, Made in Portugal' } },
+            7: { name: 'Running Cap', price: 29.00, category: 'Accessories', tag: null, tagline: 'UV Protection', photo: 'photo-1588117305388-c2631a279f82', reviews: 23,
+                desc: ['Shield your eyes and stay cool with our UV-protective running cap. A moisture-wicking sweatband keeps sweat out of your eyes on the hottest days.', 'Features a curved brim for sun protection, an adjustable back strap, and a lightweight, packable design.'],
+                features: ['UPF 50+ Sun Protection', 'Moisture-Wicking Sweatband', 'Curved Brim for Glare Reduction', 'Adjustable, Packable Design'],
+                material: { fabric: '100% Recycled Polyester', lining: 'Moisture-Wicking Sweatband', care: 'Hand wash cold, air dry', origin: 'Designed in Berlin, Made in Portugal' } },
+            8: { name: 'Performance Socks', price: 19.00, category: 'Accessories', tag: 'New Arrival', tagline: 'Anti-Blister Technology', photo: 'photo-1576566588028-4147f3842f27', reviews: 36,
+                desc: ['Anti-blister technology meets all-day comfort. Cushioned zones at the heel and forefoot protect your feet mile after mile.', 'Features arch compression for support, moisture-wicking yarn, and seamless toe construction.'],
+                features: ['Anti-Blister Cushioned Zones', 'Arch Compression Support', 'Moisture-Wicking Yarn', 'Seamless Toe Construction'],
+                material: { fabric: '70% Nylon, 20% Cotton, 10% Elastane', lining: 'N/A', care: 'Machine wash cold, tumble dry low', origin: 'Designed in Berlin, Made in Portugal' } },
+            9: { name: 'Windbreaker', price: 149.00, category: 'Jackets', tag: null, tagline: 'All-Weather Protection', photo: 'photo-1591047139829-d91aecb6caea', reviews: 52,
+                desc: ['All-weather protection for runners who never skip a session. A packable, wind-resistant shell that shrugs off drizzle and cuts the chill.', 'Features an ultra-packable design that stows in its own pocket, sealed seams, and full-zip ventilation.'],
+                features: ['Ultra-Packable, Stows in Its Own Pocket', 'Wind-Resistant Sealed Seams', 'Full-Zip Underarm Ventilation', 'Reflective Details for Low-Light Visibility'],
+                material: { fabric: '100% Recycled Nylon Ripstop', lining: 'Mesh Ventilation Panels', care: 'Machine wash cold, do not tumble dry', origin: 'Designed in Berlin, Made in Portugal' } },
+            10: { name: 'Tech Hoodie', price: 95.00, category: 'Tops', tag: null, tagline: 'Pre/Post Run Essential', photo: 'photo-1618354691373-d851c5c3a990', reviews: 29,
+                desc: ['The perfect pre- and post-run layer. Soft, technical fleece keeps you warm at the start line and comfortable long after you’ve crossed the finish.', 'Features a kangaroo pocket, adjustable hood, and thumbhole cuffs for extra warmth.'],
+                features: ['Soft Technical Fleece', 'Kangaroo Pocket Storage', 'Adjustable Drawstring Hood', 'Thumbhole Cuffs for Extra Warmth'],
+                material: { fabric: '80% Cotton, 20% Recycled Polyester (Fleece)', lining: 'Brushed Fleece Interior', care: 'Machine wash cold, tumble dry low', origin: 'Designed in Berlin, Made in Portugal' } },
+            11: { name: 'Insulated Bottle', price: 35.00, category: 'Accessories', tag: null, tagline: '500ml Capacity', photo: 'photo-1553062407-98eeb64c6a62', reviews: 15,
+                desc: ['Stay hydrated mile after mile with our 500ml insulated bottle. Double-wall vacuum insulation keeps drinks cold for up to 24 hours.', 'Features a leak-proof lid, a durable stainless-steel body, and a carry loop that clips to any running belt.'],
+                features: ['Double-Wall Vacuum Insulation', 'Keeps Drinks Cold Up to 24 Hours', 'Leak-Proof Locking Lid', 'Durable Stainless-Steel Body'],
+                material: { fabric: '18/8 Stainless Steel', lining: 'Vacuum-Insulated Double Wall', care: 'Hand wash recommended', origin: 'Designed in Berlin' } },
+            12: { name: 'Running Belt', price: 25.00, category: 'Accessories', tag: null, tagline: 'Phone & Key Storage', photo: 'photo-1591561954557-26941169b49e', reviews: 22,
+                desc: ['Carry your essentials hands-free. A snug, no-bounce running belt with room for your phone, keys, and cards.', 'Features water-resistant zippered pockets, an adjustable elastic strap, and reflective trim for visibility.'],
+                features: ['Water-Resistant Zippered Pockets', 'No-Bounce Adjustable Strap', 'Reflective Trim for Visibility', 'Fits Phones Up to 6.7"'],
+                material: { fabric: 'Neoprene & Water-Resistant Nylon', lining: 'N/A', care: 'Wipe clean with a damp cloth', origin: 'Designed in Berlin, Made in Portugal' } }
+        };
+
+        // ===== RESOLVE PRODUCT FROM URL =====
+        const urlParams = new URLSearchParams(window.location.search);
+        const requestedId = parseInt(urlParams.get('id'), 10);
+        const productId = productData[requestedId] ? requestedId : 1;
+        const product = productData[productId];
+        const imageUrl = (size) => `https://images.unsplash.com/${product.photo}?${size}&fit=crop`;
+
+        // ===== RENDER PRODUCT CONTENT =====
+        document.title = `${product.name} - day one Run`;
+        document.getElementById('product-breadcrumb').textContent = product.name;
+        document.getElementById('product-name').textContent = product.name;
+        document.getElementById('product-price').textContent = `€${product.price.toFixed(2)}`;
+        document.getElementById('product-review-count').textContent = `(${product.reviews} reviews)`;
+        document.getElementById('product-desc-1').textContent = product.desc[0];
+        document.getElementById('product-desc-2').textContent = product.desc[1];
+        document.getElementById('material-fabric').textContent = product.material.fabric;
+        document.getElementById('material-lining').textContent = product.material.lining;
+        document.getElementById('material-care').textContent = product.material.care;
+        document.getElementById('material-origin').textContent = product.material.origin;
+        document.getElementById('add-to-cart').textContent = `ADD TO CART - €${product.price.toFixed(2)}`;
+
+        const tagWrap = document.getElementById('product-tag-wrap');
+        if (product.tag) {
+            document.getElementById('product-tag').textContent = product.tag;
+            tagWrap.style.display = '';
+        } else {
+            tagWrap.style.display = 'none';
+        }
+
+        document.getElementById('product-features').innerHTML = product.features.map(f => `
+            <li class="flex items-start">
+                <span class="text-accent-red mr-3 mt-1">✓</span>
+                <span class="text-gray-300">${f}</span>
+            </li>
+        `).join('');
+
+        // Main image + thumbnails (same photo, different crops — no alternate-angle shots available)
+        const mainImage = document.getElementById('main-image');
+        mainImage.src = imageUrl('w=800&h=1000');
+        mainImage.alt = product.name;
+
+        const thumbsContainer = document.getElementById('thumbnails');
+        thumbsContainer.innerHTML = [0, 1, 2, 3].map(i => `
+            <img src="${imageUrl('w=200&h=200')}"
+                 alt="${product.name} thumbnail ${i + 1}"
+                 class="thumbnail w-full h-24 object-cover cursor-pointer border-2 ${i === 0 ? 'border-white opacity-100' : 'border-gray-700 opacity-50'} hover:opacity-75 transition">
+        `).join('');
+
+        // Related products: next 4 products in the catalog, wrapping around, excluding current
+        const allIds = Object.keys(productData).map(Number);
+        const relatedIds = [];
+        for (let i = 1; relatedIds.length < 4 && i <= allIds.length; i++) {
+            const candidate = ((productId - 1 + i) % allIds.length) + 1;
+            if (candidate !== productId) relatedIds.push(candidate);
+        }
+        document.getElementById('related-products').innerHTML = relatedIds.map(id => {
+            const p = productData[id];
+            const url = `https://images.unsplash.com/${p.photo}?w=400&h=500&fit=crop`;
+            return `
+                <a href="product-details.html?id=${id}" class="hover-scale block group">
+                    <div class="relative overflow-hidden mb-4">
+                        <img src="${url}" alt="${p.name}" class="w-full h-80 md:h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <p class="text-sm font-semibold mb-1">${p.name}</p>
+                    <p class="text-muted-gray text-xs mb-2">${p.tagline}</p>
+                    <p class="font-bold text-sm">€${p.price.toFixed(2)}</p>
+                </a>
+            `;
+        }).join('');
+
         // Thumbnail image switching
         const thumbnails = document.querySelectorAll('.thumbnail');
-        const mainImage = document.getElementById('main-image');
-        
+
         thumbnails.forEach((thumb) => {
             thumb.addEventListener('click', function() {
                 thumbnails.forEach(t => {
@@ -444,7 +489,7 @@
                 mainImage.src = this.src.replace('w=200&h=200', 'w=800&h=1000');
             });
         });
-        
+
         // Color selection
         const colorBtns = document.querySelectorAll('.color-btn');
         const selectedColorText = document.getElementById('selected-color');
@@ -501,44 +546,42 @@
         });
         
         function updateCartButtonPrice() {
-            const basePrice = 129;
-            const total = (basePrice * quantity).toFixed(2);
+            const total = (product.price * quantity).toFixed(2);
             addToCartBtn.textContent = `ADD TO CART - €${total}`;
         }
-        
+
         // Add to cart
         addToCartBtn.addEventListener('click', function() {
             const selectedSize = document.querySelector('.size-btn.bg-white').dataset.size;
             const selectedColor = document.querySelector('.color-btn.border-white').dataset.color;
-            const productName = document.getElementById('product-name').textContent;
-            
+
             // Get cart from localStorage
             let cart = JSON.parse(localStorage.getItem('cart')) || [];
-            
+
             // Add item to cart
             cart.push({
                 id: Date.now(),
-                name: productName,
-                price: 129.00,
+                name: product.name,
+                price: product.price,
                 size: selectedSize,
                 color: selectedColor,
                 quantity: quantity,
                 image: mainImage.src
             });
-            
+
             // Save to localStorage
             localStorage.setItem('cart', JSON.stringify(cart));
-            
+
             // Update cart count
             updateCartCount();
-            
+
             // Visual feedback
             this.innerHTML = '✓ ADDED TO CART';
             this.classList.add('bg-green-600');
             this.classList.remove('bg-white', 'text-black');
-            
+
             setTimeout(() => {
-                this.innerHTML = 'ADD TO CART - €129.00';
+                this.innerHTML = `ADD TO CART - €${(product.price * quantity).toFixed(2)}`;
                 this.classList.remove('bg-green-600');
                 this.classList.add('bg-white', 'text-black');
             }, 2000);

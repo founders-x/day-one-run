@@ -170,8 +170,9 @@ function validateEmail(email) {
 
 // ===== NOTIFICATION SYSTEM =====
 function showNotification(message, type = 'info') {
+    const colors = { success: 'green-600', error: 'red-600', info: 'gray-700' };
     const notification = document.createElement('div');
-    notification.className = `fixed top-24 right-6 bg-${type === 'success' ? 'green-600' : 'red-600'} text-white px-6 py-4 rounded z-50 animate-fade-in`;
+    notification.className = `fixed top-24 right-6 bg-${colors[type] || colors.info} text-white px-6 py-4 rounded z-50 animate-fade-in`;
     notification.textContent = message;
     
     document.body.appendChild(notification);

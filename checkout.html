@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout - day one Run</title>
+    <meta name="description" content="Secure checkout for day one Run performance apparel.">
+    <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,8 +54,8 @@
                         <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
                         <div class="space-y-4">
                             <div>
-                                <label class="block text-sm font-semibold mb-2">Email</label>
-                                <input type="email" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-email" class="block text-sm font-semibold mb-2">Email</label>
+                                <input type="email" id="checkout-email" name="email" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                             <div class="flex items-center">
                                 <input type="checkbox" id="newsletter" class="mr-2">
@@ -67,30 +69,30 @@
                         <h2 class="text-2xl font-bold mb-6">Shipping Address</h2>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-sm font-semibold mb-2">First Name</label>
-                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-first-name" class="block text-sm font-semibold mb-2">First Name</label>
+                                <input type="text" id="checkout-first-name" name="firstName" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                             <div>
-                                <label class="block text-sm font-semibold mb-2">Last Name</label>
-                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-last-name" class="block text-sm font-semibold mb-2">Last Name</label>
+                                <input type="text" id="checkout-last-name" name="lastName" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                         </div>
                         <div class="mt-4">
-                            <label class="block text-sm font-semibold mb-2">Address</label>
-                            <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            <label for="checkout-address" class="block text-sm font-semibold mb-2">Address</label>
+                            <input type="text" id="checkout-address" name="address" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
                             <div>
-                                <label class="block text-sm font-semibold mb-2">City</label>
-                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-city" class="block text-sm font-semibold mb-2">City</label>
+                                <input type="text" id="checkout-city" name="city" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                             <div>
-                                <label class="block text-sm font-semibold mb-2">Postal Code</label>
-                                <input type="text" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-postal" class="block text-sm font-semibold mb-2">Postal Code</label>
+                                <input type="text" id="checkout-postal" name="postalCode" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                             <div>
-                                <label class="block text-sm font-semibold mb-2">Country</label>
-                                <select required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <label for="checkout-country" class="block text-sm font-semibold mb-2">Country</label>
+                                <select id="checkout-country" name="country" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                                     <option value="">Select Country</option>
                                     <option value="DE">Germany</option>
                                     <option value="AT">Austria</option>
@@ -101,8 +103,8 @@
                             </div>
                         </div>
                         <div class="mt-4">
-                            <label class="block text-sm font-semibold mb-2">Phone (optional)</label>
-                            <input type="tel" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                            <label for="checkout-phone" class="block text-sm font-semibold mb-2">Phone (optional)</label>
+                            <input type="tel" id="checkout-phone" name="phone" class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                         </div>
                     </div>
 
@@ -123,19 +125,20 @@
                         <div id="card-details" class="space-y-4">
                             <div>
                                 <label class="block text-sm font-semibold mb-2">Card Number</label>
-                                <input type="text" placeholder="1234 5678 9012 3456" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                             </div>
                             <div class="grid grid-cols-2 gap-4">
                                 <div>
                                     <label class="block text-sm font-semibold mb-2">Expiry Date</label>
-                                    <input type="text" placeholder="MM / YY" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                    <input type="text" id="card-expiry" placeholder="MM / YY" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                                 </div>
                                 <div>
                                     <label class="block text-sm font-semibold mb-2">CVV</label>
-                                    <input type="text" placeholder="123" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
+                                    <input type="text" id="card-cvv" placeholder="123" required class="w-full bg-black border border-gray-700 px-4 py-3 focus:outline-none focus:border-white transition">
                                 </div>
                             </div>
                         </div>
+                        <p id="paypal-note" class="text-sm text-gray-300 hidden">You'll be redirected to PayPal to complete payment after clicking "Complete Order".</p>
                     </div>
 
                     <button type="submit" class="btn-primary bg-white text-black px-12 py-4 font-bold text-sm hover:bg-gray-200 transition w-full">
@@ -200,6 +203,25 @@
 
     <script src="js/script.js"></script>
     <script>
+        // Toggle card fields based on selected payment method
+        const paymentRadios = document.querySelectorAll('input[name="payment"]');
+        const cardDetails = document.getElementById('card-details');
+        const paypalNote = document.getElementById('paypal-note');
+        const cardInputs = [document.getElementById('card-number'), document.getElementById('card-expiry'), document.getElementById('card-cvv')];
+
+        function updatePaymentMethod() {
+            const method = document.querySelector('input[name="payment"]:checked').value;
+            const isCard = method === 'card';
+            cardDetails.classList.toggle('hidden', !isCard);
+            paypalNote.classList.toggle('hidden', isCard);
+            cardInputs.forEach(input => {
+                input.required = isCard;
+            });
+        }
+
+        paymentRadios.forEach(radio => radio.addEventListener('change', updatePaymentMethod));
+        updatePaymentMethod();
+
         // Load checkout items
         function loadCheckoutItems() {
             const cart = JSON.parse(localStorage.getItem('cart')) || [];
